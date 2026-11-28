@@ -4102,6 +4102,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:rohlik": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Rohlik",
+"ok": true,
+"worked": true
+},
 "ashby:rundoo": {
 "added": "2026-10-04",
 "fails": 0,
@@ -16005,6 +16013,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Canada Geosyntec",
+"ok": true,
+"worked": true
+},
+"icims:cancareers-yelp": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Cancareers Yelp",
 "ok": true,
 "worked": true
 },
@@ -28656,6 +28672,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:hdga.fa.em3.oraclecloud.com/Lucyelectric": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Hdga",
+"ok": true,
+"worked": true
+},
 "oracle:hdhe.fa.em3.oraclecloud.com/CX": {
 "added": "2026-11-05",
 "fails": 0,
@@ -29119,6 +29143,14 @@
 "added": "2026-10-05",
 "fails": 0,
 "name": "Honeywell",
+"ok": true,
+"worked": true
+},
+"oracle:ibrvjb.fa.ocs.oraclecloud.com/cx_1": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "EPE",
 "ok": true,
 "worked": true
 },
@@ -30227,6 +30259,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:Believe": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Believe",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:Bertelsmann-Jobs": {
 "added": "2026-10-05",
 "fails": 0,
@@ -30692,6 +30732,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:Iliad-Free": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Iliad - Free",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:InbulksCorp": {
 "added": "2026-10-04",
 "fails": 0,
@@ -30909,6 +30957,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "Loram",
+"ok": true,
+"worked": true
+},
+"smartrecruiters:Lostar": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Lostar",
 "ok": true,
 "worked": true
 },
@@ -31763,6 +31819,14 @@
 "fails": 0,
 "from": "survey",
 "name": "AUTO1 Group",
+"ok": true,
+"worked": true
+},
+"smartrecruiters:avaloq1": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Avaloq",
 "ok": true,
 "worked": true
 },
@@ -39971,6 +40035,14 @@
 "ok": true,
 "worked": true
 },
+"workday:asuep/wd5/newswell": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Asuep",
+"ok": true,
+"worked": true
+},
 "workday:atcllc/wd5/atcllc": {
 "added": "2026-10-04",
 "fails": 0,
@@ -40006,6 +40078,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "Athene",
+"ok": true,
+"worked": true
+},
+"workday:athora/wd3/athora-careers": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Athora",
 "ok": true,
 "worked": true
 },
@@ -42521,6 +42601,14 @@
 "ok": true,
 "worked": true
 },
+"workday:clearesult/wd1/CLEAResult_External_Careers": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Clearesult",
+"ok": true,
+"worked": true
+},
 "workday:clearwateranalytics/wd1/Clearwater_Analytics_Careers": {
 "added": "2026-10-04",
 "fails": 0,
@@ -43542,6 +43630,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "Dee Zee",
+"ok": true,
+"worked": true
+},
+"workday:delo/wd103/DELO-Jobs": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Delo",
 "ok": true,
 "worked": true
 },
@@ -45236,6 +45332,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Fiskars",
+"ok": true,
+"worked": true
+},
+"workday:fivebelow/wd1/fivebelowcareers": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Five Below",
 "ok": true,
 "worked": true
 },
@@ -51566,6 +51670,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Ohiohealth",
+"ok": true,
+"worked": true
+},
+"workday:ohmium/wd12/Ohmium_Careers": {
+"added": "2026-11-28",
+"fails": 0,
+"from": "survey",
+"name": "Ohmium",
 "ok": true,
 "worked": true
 },
