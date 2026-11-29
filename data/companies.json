@@ -2859,6 +2859,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:lucis": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "Lucis",
+"ok": true,
+"worked": true
+},
 "ashby:lumilens": {
 "added": "2026-10-05",
 "fails": 0,
@@ -8155,6 +8163,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:championsgroupholdings": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "Champions Group Holdings",
+"ok": true,
+"worked": true
+},
 "greenhouse:chargepoint": {
 "added": "2026-10-05",
 "fails": 0,
@@ -10992,6 +11008,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:jetsonhome": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "Jetson Home",
+"ok": true,
+"worked": true
+},
 "greenhouse:jetzero": {
 "added": "2026-10-06",
 "fails": 0,
@@ -11350,6 +11374,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Labelbox",
+"ok": true,
+"worked": true
+},
+"greenhouse:laclippers": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "LA Clippers",
 "ok": true,
 "worked": true
 },
@@ -20083,6 +20115,14 @@
 "ok": true,
 "worked": true
 },
+"icims:jobs-bylight": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "By Light Professional IT Services",
+"ok": true,
+"worked": true
+},
 "icims:jobs-canon": {
 "added": "2026-10-05",
 "fails": 0,
@@ -24952,6 +24992,14 @@
 "ok": true,
 "worked": true
 },
+"lever:zeta": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "Zeta",
+"ok": true,
+"worked": true
+},
 "lever:zippi": {
 "added": "2026-10-05",
 "fails": 0,
@@ -26098,6 +26146,14 @@
 "fails": 0,
 "from": "survey",
 "name": "CRS",
+"ok": true,
+"worked": true
+},
+"oracle:eiqg.fa.us2.oraclecloud.com/CX_1": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "ABM US",
 "ok": true,
 "worked": true
 },
@@ -30728,6 +30784,14 @@
 "fails": 0,
 "from": "survey",
 "name": "IFS",
+"ok": true,
+"worked": true
+},
+"smartrecruiters:IHSTowers": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "IHS Towers",
 "ok": true,
 "worked": true
 },
@@ -35603,6 +35667,14 @@
 "ok": true,
 "worked": true
 },
+"workable:ackerherz": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "Ackerherz",
+"ok": true,
+"worked": true
+},
 "workable:activate-interactive-pte-ltd": {
 "added": "2026-10-05",
 "fails": 0,
@@ -35671,6 +35743,14 @@
 "added": "2026-10-05",
 "fails": 0,
 "name": "Al Warren Oil Company",
+"ok": true,
+"worked": true
+},
+"workable:algaecal": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "Algaecal",
 "ok": true,
 "worked": true
 },
@@ -39241,6 +39321,14 @@
 "added": "2026-10-16",
 "fails": 0,
 "name": "Ally Bank",
+"ok": true,
+"worked": true
+},
+"workday:alsglobal/wd103/External": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "ALS Global",
 "ok": true,
 "worked": true
 },
@@ -43107,6 +43195,14 @@
 "ok": true,
 "worked": true
 },
+"workday:cornell/wd1/ccecareerpage": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "Cornell Cooperative Extension",
+"ok": true,
+"worked": true
+},
 "workday:cornell/wd1/cornellcareerpage": {
 "added": "2026-10-05",
 "fails": 0,
@@ -43597,6 +43693,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Deutsche Bank",
+"ok": true,
+"worked": true
+},
+"workday:db/wd3/dwswebsite": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "DWS",
 "ok": true,
 "worked": true
 },
@@ -48205,6 +48309,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Jackson Healthcare",
+"ok": true,
+"worked": true
+},
+"workday:jacksonhealthcare/wd1/careers-locumtenens": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "Jacksonhealthcare",
 "ok": true,
 "worked": true
 },
@@ -54821,6 +54933,14 @@
 "ok": true,
 "worked": true
 },
+"workday:sluhn/wd1/collegeofhealthsciences": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "Sluhn",
+"ok": true,
+"worked": true
+},
 "workday:sluhn/wd1/internships_coops": {
 "added": "2026-10-05",
 "fails": 0,
@@ -58540,6 +58660,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Wmg (WMGGERMANY)",
+"ok": true,
+"worked": true
+},
+"workday:wmg/wd1/wmgglobal": {
+"added": "2026-11-29",
+"fails": 0,
+"from": "survey",
+"name": "Wmg",
 "ok": true,
 "worked": true
 },
