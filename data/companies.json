@@ -306,14 +306,14 @@
 },
 "ashby:Verne Robotics": {
 "added": "2026-10-04",
-"fails": 13,
+"fails": 14,
 "name": "Verne Robotics",
 "ok": false,
 "worked": true
 },
 "ashby:a16z": {
 "added": "2026-11-03",
-"fails": 40,
+"fails": 41,
 "from": "survey",
 "name": "A16Z",
 "ok": false,
@@ -321,7 +321,7 @@
 },
 "ashby:a37": {
 "added": "2026-10-05",
-"fails": 144,
+"fails": 145,
 "from": "survey",
 "name": "A37",
 "ok": false,
@@ -476,7 +476,7 @@
 },
 "ashby:alpic": {
 "added": "2026-10-05",
-"fails": 168,
+"fails": 169,
 "from": "survey",
 "name": "Alpic",
 "ok": false,
@@ -710,7 +710,7 @@
 },
 "ashby:atomicsemi": {
 "added": "2026-11-29",
-"fails": 2,
+"fails": 3,
 "name": "Atomic Semi",
 "ok": false
 },
@@ -814,7 +814,7 @@
 },
 "ashby:beaconsoftware": {
 "added": "2026-10-04",
-"fails": 87,
+"fails": 88,
 "name": "Beacon Software",
 "ok": false,
 "worked": true
@@ -996,7 +996,7 @@
 },
 "ashby:brightstar-ai": {
 "added": "2026-10-04",
-"fails": 5,
+"fails": 6,
 "name": "Brightstar.AI",
 "ok": false,
 "worked": true
@@ -1201,7 +1201,7 @@
 },
 "ashby:coinhako": {
 "added": "2026-10-05",
-"fails": 71,
+"fails": 72,
 "from": "survey",
 "name": "Coinhako",
 "ok": false,
@@ -1743,7 +1743,7 @@
 },
 "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a": {
 "added": "2026-10-28",
-"fails": 13,
+"fails": 14,
 "name": "Shield AI",
 "ok": false,
 "worked": true
@@ -1834,7 +1834,7 @@
 },
 "ashby:firetiger": {
 "added": "2026-10-04",
-"fails": 82,
+"fails": 83,
 "name": "Firetiger",
 "ok": false,
 "worked": true
@@ -2751,7 +2751,7 @@
 },
 "ashby:libra": {
 "added": "2026-10-05",
-"fails": 43,
+"fails": 44,
 "from": "survey",
 "name": "Libra",
 "ok": false,
@@ -2978,7 +2978,7 @@
 },
 "ashby:maximor": {
 "added": "2026-10-04",
-"fails": 147,
+"fails": 148,
 "name": "Maximor AI",
 "ok": false,
 "worked": true
@@ -3525,7 +3525,7 @@
 },
 "ashby:paires": {
 "added": "2026-10-05",
-"fails": 152,
+"fails": 153,
 "from": "survey",
 "name": "Paires",
 "ok": false,
@@ -4747,7 +4747,7 @@
 },
 "ashby:tilderesearch": {
 "added": "2026-10-04",
-"fails": 81,
+"fails": 82,
 "name": "Tilde Research",
 "ok": false,
 "worked": true
@@ -4845,7 +4845,7 @@
 },
 "ashby:twin-so": {
 "added": "2026-10-05",
-"fails": 130,
+"fails": 131,
 "from": "survey",
 "name": "Twin Labs",
 "ok": false,
@@ -5115,7 +5115,7 @@
 },
 "ashby:whatnot": {
 "added": "2026-11-29",
-"fails": 2,
+"fails": 3,
 "name": "WhatNot",
 "ok": false
 },
@@ -5381,7 +5381,7 @@
 },
 "avature:twosigma.avature.net/careers": {
 "added": "2026-11-13",
-"fails": 34,
+"fails": 35,
 "name": "Two Sigma",
 "ok": false,
 "worked": true
@@ -5981,7 +5981,7 @@
 },
 "eightfold:fcx.eightfold.ai|fcx.com": {
 "added": "2026-10-10",
-"fails": 46,
+"fails": 47,
 "from": "survey",
 "name": "Freeport-McMoRan",
 "ok": false,
@@ -6226,9 +6226,9 @@
 },
 "eightfold:qualcomm.eightfold.ai|": {
 "added": "2026-10-05",
-"fails": 1,
+"fails": 0,
 "name": "Qualcomm",
-"ok": false,
+"ok": true,
 "worked": true
 },
 "eightfold:ralliant.eightfold.ai|": {
@@ -6681,7 +6681,7 @@
 },
 "greenhouse:allencontrolsystems": {
 "added": "2026-10-05",
-"fails": 64,
+"fails": 65,
 "from": "survey",
 "name": "Allen Control Systems",
 "ok": false,
@@ -6894,7 +6894,7 @@
 },
 "greenhouse:aninebing": {
 "added": "2026-10-05",
-"fails": 30,
+"fails": 31,
 "from": "survey",
 "name": "ANINE BING",
 "ok": false,
@@ -6924,7 +6924,7 @@
 },
 "greenhouse:aperaaiinc": {
 "added": "2026-10-04",
-"fails": 7,
+"fails": 8,
 "name": "Apera AI",
 "ok": false,
 "worked": true
@@ -7809,7 +7809,7 @@
 },
 "greenhouse:bucknerinternational": {
 "added": "2026-10-05",
-"fails": 112,
+"fails": 113,
 "from": "survey",
 "name": "Bucknerinternational",
 "ok": false,
@@ -8866,7 +8866,7 @@
 },
 "greenhouse:doctolib": {
 "added": "2026-10-05",
-"fails": 70,
+"fails": 71,
 "from": "survey",
 "name": "Doctolib",
 "ok": false,
@@ -9226,7 +9226,7 @@
 },
 "greenhouse:everstreamanalytics": {
 "added": "2026-10-05",
-"fails": 74,
+"fails": 75,
 "from": "survey",
 "name": "Everstreamanalytics",
 "ok": false,
@@ -10213,7 +10213,7 @@
 },
 "greenhouse:hala": {
 "added": "2026-10-05",
-"fails": 162,
+"fails": 163,
 "from": "survey",
 "name": "Hala",
 "ok": false,
@@ -10300,7 +10300,7 @@
 },
 "greenhouse:headoutcareers": {
 "added": "2026-10-05",
-"fails": 27,
+"fails": 28,
 "from": "survey",
 "name": "Headout",
 "ok": false,
@@ -10932,7 +10932,7 @@
 },
 "greenhouse:isidor": {
 "added": "2026-10-05",
-"fails": 136,
+"fails": 137,
 "from": "survey",
 "name": "Isidor",
 "ok": false,
@@ -12615,7 +12615,7 @@
 },
 "greenhouse:oldmissioncapital": {
 "added": "2026-10-05",
-"fails": 117,
+"fails": 118,
 "from": "survey",
 "name": "Old Mission Capital",
 "ok": false,
@@ -12836,7 +12836,7 @@
 },
 "greenhouse:parloa": {
 "added": "2026-10-05",
-"fails": 58,
+"fails": 59,
 "from": "survey",
 "name": "Parloa",
 "ok": false,
@@ -13077,7 +13077,7 @@
 },
 "greenhouse:pretiuminternships2027": {
 "added": "2026-10-31",
-"fails": 57,
+"fails": 58,
 "name": "Pretium",
 "ok": false,
 "worked": true
@@ -13880,7 +13880,7 @@
 },
 "greenhouse:scoutai": {
 "added": "2026-10-05",
-"fails": 123,
+"fails": 124,
 "from": "survey",
 "name": "Scout AI",
 "ok": false,
@@ -14043,7 +14043,7 @@
 },
 "greenhouse:shein": {
 "added": "2026-10-05",
-"fails": 15,
+"fails": 16,
 "from": "survey",
 "name": "Shein",
 "ok": false,
@@ -14098,101 +14098,101 @@
 },
 "greenhouse:signifyd95": {
 "added": "2026-10-06",
-"fails": 0,
+"fails": 1,
 "name": "Signifyd",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:siliconranch": {
 "added": "2026-10-05",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Silicon Ranch Corporation",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:simplifynext": {
 "added": "2026-10-05",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Simplifynext",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:simpsongumpertzheger": {
 "added": "2026-10-05",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Simpsongumpertzheger",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:simula": {
 "added": "2026-11-06",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Simula Research Laboratory",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:singlestore": {
 "added": "2026-10-04",
-"fails": 0,
+"fails": 1,
 "name": "SingleStore",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:sitimecorporation": {
 "added": "2026-10-29",
-"fails": 0,
+"fails": 1,
 "name": "SiTime",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:skhynixmemorysolutionsamericainc": {
 "added": "2026-10-04",
-"fails": 0,
+"fails": 1,
 "name": "SK Hynix Memory Solution",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:skildai-careers": {
 "added": "2026-10-05",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Skild AI",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:skillzinc": {
 "added": "2026-10-05",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "skillz",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:skinclique": {
 "added": "2026-10-05",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Skin Clique",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:smartlyio": {
 "added": "2026-10-04",
-"fails": 0,
+"fails": 1,
 "name": "Smartly.io",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:smartsheet": {
 "added": "2026-10-05",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Smartsheet",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "greenhouse:snorkelai": {
@@ -14991,7 +14991,7 @@
 },
 "greenhouse:thoughtworks": {
 "added": "2026-10-05",
-"fails": 11,
+"fails": 12,
 "from": "survey",
 "name": "Thoughtworks",
 "ok": false,
@@ -15517,7 +15517,7 @@
 },
 "greenhouse:visiersolutionsinc": {
 "added": "2026-10-11",
-"fails": 145,
+"fails": 146,
 "from": "survey",
 "name": "Visier Solutions",
 "ok": false,
@@ -15547,7 +15547,7 @@
 },
 "greenhouse:voter": {
 "added": "2026-10-10",
-"fails": 58,
+"fails": 59,
 "from": "survey",
 "name": "Vot-ER",
 "ok": false,
@@ -22047,7 +22047,7 @@
 },
 "lever:InfrastructureandCapitalProjects": {
 "added": "2026-10-05",
-"fails": 64,
+"fails": 65,
 "from": "survey",
 "name": "Accenture Infrastructure and Capital Projects, LLC",
 "ok": false,
@@ -22195,7 +22195,7 @@
 },
 "lever:aircall": {
 "added": "2026-10-05",
-"fails": 71,
+"fails": 72,
 "from": "survey",
 "name": "Aircall",
 "ok": false,
@@ -22620,7 +22620,7 @@
 },
 "lever:cirrus": {
 "added": "2026-11-29",
-"fails": 2,
+"fails": 3,
 "name": "Cirrus Logic",
 "ok": false
 },
@@ -24143,7 +24143,7 @@
 },
 "lever:quantinuum": {
 "added": "2026-11-29",
-"fails": 2,
+"fails": 3,
 "name": "Quantinuum",
 "ok": false
 },
@@ -24549,7 +24549,7 @@
 },
 "lever:suger": {
 "added": "2026-10-05",
-"fails": 171,
+"fails": 172,
 "from": "survey",
 "name": "Suger.io",
 "ok": false,
@@ -24698,7 +24698,7 @@
 },
 "lever:tryriot": {
 "added": "2026-10-05",
-"fails": 44,
+"fails": 45,
 "from": "survey",
 "name": "Riot Security",
 "ok": false,
@@ -24854,7 +24854,7 @@
 },
 "lever:waterfall": {
 "added": "2026-10-05",
-"fails": 12,
+"fails": 13,
 "from": "survey",
 "name": "Waterfall",
 "ok": false,
@@ -33133,7 +33133,7 @@
 },
 "taleo:energytransfer/etp_ext": {
 "added": "2026-11-29",
-"fails": 2,
+"fails": 3,
 "name": "Energy Transfer Partners",
 "ok": false
 },
@@ -36578,31 +36578,31 @@
 },
 "workable:diversecomputing": {
 "added": "2026-10-06",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Diverse Computing",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "workable:dopay-8": {
 "added": "2026-10-14",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Dopay",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "workable:ebcfinancialgroup": {
 "added": "2026-11-20",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "EBC Group",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "workable:ecareers": {
 "added": "2026-10-28",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "e-Careers",
 "ok": false,
@@ -36610,14 +36610,14 @@
 },
 "workable:ecliptic-enterprises-corporation": {
 "added": "2026-11-18",
-"fails": 3,
+"fails": 4,
 "name": "Ecliptic Enterprises",
 "ok": false,
 "worked": true
 },
 "workable:egypt-education-platform": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Egypt Education Platform",
 "ok": false,
@@ -36625,7 +36625,7 @@
 },
 "workable:eldoradogold": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Hellas Gold S.A.",
 "ok": false,
@@ -36633,7 +36633,7 @@
 },
 "workable:electrum": {
 "added": "2026-11-20",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Electrum Software",
 "ok": false,
@@ -36641,14 +36641,14 @@
 },
 "workable:eluvio": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Eluvio",
 "ok": false,
 "worked": true
 },
 "workable:elvespeed": {
 "added": "2026-10-30",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Elve Inc",
 "ok": false,
@@ -36656,7 +36656,7 @@
 },
 "workable:emergent-group": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Emergent Group",
 "ok": false,
@@ -36664,7 +36664,7 @@
 },
 "workable:enermech": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Enermech",
 "ok": false,
@@ -36672,7 +36672,7 @@
 },
 "workable:enfinity-global-2": {
 "added": "2026-11-02",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Enfinity Global",
 "ok": false,
@@ -36680,14 +36680,14 @@
 },
 "workable:enfos-inc": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "ENFOS",
 "ok": false,
 "worked": true
 },
 "workable:engagetechuk": {
 "added": "2026-10-14",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "EngageTech",
 "ok": false,
@@ -36695,7 +36695,7 @@
 },
 "workable:entouragevc": {
 "added": "2026-10-12",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Entourage",
 "ok": false,
@@ -36703,7 +36703,7 @@
 },
 "workable:envalior": {
 "added": "2026-11-20",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Envalior",
 "ok": false,
@@ -36711,7 +36711,7 @@
 },
 "workable:epos": {
 "added": "2026-11-02",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Epos",
 "ok": false,
@@ -36719,7 +36719,7 @@
 },
 "workable:esquel-group": {
 "added": "2026-10-30",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Esquel Group",
 "ok": false,
@@ -36727,15 +36727,15 @@
 },
 "workable:eurostar": {
 "added": "2026-10-13",
-"fails": 3,
+"fails": 0,
 "from": "survey",
 "name": "Eurostar International",
-"ok": false,
+"ok": true,
 "worked": true
 },
 "workable:everyday-dose-inc": {
 "added": "2026-11-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Everyday Dose Inc.",
 "ok": false,
@@ -36743,7 +36743,7 @@
 },
 "workable:evidence-action": {
 "added": "2026-11-20",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Evidence Action",
 "ok": false,
@@ -36751,7 +36751,7 @@
 },
 "workable:exoticca": {
 "added": "2026-10-21",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Exoticca",
 "ok": false,
@@ -36759,7 +36759,7 @@
 },
 "workable:exponent-energy": {
 "added": "2026-11-22",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Exponent Energy",
 "ok": false,
@@ -36767,7 +36767,7 @@
 },
 "workable:falcomm": {
 "added": "2026-11-02",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Falcomm",
 "ok": false,
@@ -36775,14 +36775,14 @@
 },
 "workable:fasanara": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Fasanara",
 "ok": false,
 "worked": true
 },
 "workable:felsburg-holt-and-ullevig": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Felsburg Holt & Ullevig",
 "ok": false,
@@ -36790,7 +36790,7 @@
 },
 "workable:fieldfisherbelgium": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Fieldfisher Belgium",
 "ok": false,
@@ -36798,7 +36798,7 @@
 },
 "workable:fifty-five": {
 "added": "2026-10-21",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Fifty Five",
 "ok": false,
@@ -36806,7 +36806,7 @@
 },
 "workable:fioneer": {
 "added": "2026-11-03",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "SAP Fioneer",
 "ok": false,
@@ -36814,7 +36814,7 @@
 },
 "workable:flexion-robotics": {
 "added": "2026-11-20",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Flexion Robotics",
 "ok": false,
@@ -36822,14 +36822,14 @@
 },
 "workable:focusrite": {
 "added": "2026-10-06",
-"fails": 3,
+"fails": 4,
 "name": "The Focusrite Group",
 "ok": false,
 "worked": true
 },
 "workable:freshcutpaper": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Freshcutpaper",
 "ok": false,
@@ -36837,7 +36837,7 @@
 },
 "workable:fsnb": {
 "added": "2026-11-22",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "First Southern National Bank",
 "ok": false,
@@ -36845,7 +36845,7 @@
 },
 "workable:fuku": {
 "added": "2026-11-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Fuku",
 "ok": false,
@@ -36853,7 +36853,7 @@
 },
 "workable:fundingsocieties": {
 "added": "2026-11-18",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Funding Societies | Modalku Group",
 "ok": false,
@@ -36861,7 +36861,7 @@
 },
 "workable:fuseenergy": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Fuse Energy",
 "ok": false,
@@ -36869,7 +36869,7 @@
 },
 "workable:g-20-advisors-ag": {
 "added": "2026-11-03",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "G-20 Group",
 "ok": false,
@@ -36877,7 +36877,7 @@
 },
 "workable:gamigo": {
 "added": "2026-11-20",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "gamigo group",
 "ok": false,
@@ -36885,7 +36885,7 @@
 },
 "workable:genetec-inc": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Genetec",
 "ok": false,
@@ -36893,7 +36893,7 @@
 },
 "workable:getolo": {
 "added": "2026-11-03",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "getolo GmbH",
 "ok": false,
@@ -36901,7 +36901,7 @@
 },
 "workable:getvocal-ai": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Getvocal Ai",
 "ok": false,
@@ -36909,7 +36909,7 @@
 },
 "workable:glenveagh-properties-plc": {
 "added": "2026-11-18",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Glenveagh Properties PLC",
 "ok": false,
@@ -36917,7 +36917,7 @@
 },
 "workable:gotymex": {
 "added": "2026-11-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Gotymex",
 "ok": false,
@@ -36925,7 +36925,7 @@
 },
 "workable:gresb": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Gresb",
 "ok": false,
@@ -36933,7 +36933,7 @@
 },
 "workable:grf-cpas-and-advisors": {
 "added": "2026-11-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Grf Cpas And Advisors",
 "ok": false,
@@ -36941,7 +36941,7 @@
 },
 "workable:guess-europe-sagl": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Guess Europe Sagl",
 "ok": false,
@@ -36949,7 +36949,7 @@
 },
 "workable:h2-health": {
 "added": "2026-11-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "H2 Health",
 "ok": false,
@@ -36957,7 +36957,7 @@
 },
 "workable:healthcorpsorg": {
 "added": "2026-11-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "HealthCorps",
 "ok": false,
@@ -36965,14 +36965,14 @@
 },
 "workable:helical": {
 "added": "2026-11-07",
-"fails": 3,
+"fails": 4,
 "name": "Helical",
 "ok": false,
 "worked": true
 },
 "workable:hextrust": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Hex Trust",
 "ok": false,
@@ -36980,7 +36980,7 @@
 },
 "workable:homa-games": {
 "added": "2026-11-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Homa",
 "ok": false,
@@ -36988,7 +36988,7 @@
 },
 "workable:homey": {
 "added": "2026-11-09",
-"fails": 6,
+"fails": 7,
 "from": "survey",
 "name": "Homey",
 "ok": false,
@@ -36996,7 +36996,7 @@
 },
 "workable:hubtype": {
 "added": "2026-11-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Hubtype",
 "ok": false,
@@ -37004,14 +37004,14 @@
 },
 "workable:hyperlight": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "HyperLight",
 "ok": false,
 "worked": true
 },
 "workable:ibmcid": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "IBMC",
 "ok": false,
@@ -37019,15 +37019,15 @@
 },
 "workable:iglooinsure": {
 "added": "2026-10-29",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Igloo",
-"ok": true,
+"ok": false,
 "worked": true
 },
 "workable:impactastrategy": {
 "added": "2026-11-18",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Impactastrategy",
 "ok": false,
@@ -37035,7 +37035,7 @@
 },
 "workable:improvedcf": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Improved Corporate Finance",
 "ok": false,
@@ -37043,7 +37043,7 @@
 },
 "workable:inautalent": {
 "added": "2026-11-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Inautalent",
 "ok": false,
@@ -37051,7 +37051,7 @@
 },
 "workable:indico": {
 "added": "2026-11-01",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Indico",
 "ok": false,
@@ -37059,7 +37059,7 @@
 },
 "workable:innovaccer-analytics": {
 "added": "2026-10-18",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Innovaccer",
 "ok": false,
@@ -37067,7 +37067,7 @@
 },
 "workable:innovative-rocket-technologies-inc": {
 "added": "2026-11-20",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Innovative Rocket Technologies Inc.",
 "ok": false,
@@ -37075,7 +37075,7 @@
 },
 "workable:interpath-advisory": {
 "added": "2026-11-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Interpath Advisory",
 "ok": false,
@@ -37083,7 +37083,7 @@
 },
 "workable:itss": {
 "added": "2026-11-22",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Itss",
 "ok": false,
@@ -37091,14 +37091,14 @@
 },
 "workable:javelin-global-commodities": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Javelin Global Commodities",
 "ok": false,
 "worked": true
 },
 "workable:jeenka": {
 "added": "2026-11-20",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Jeenka",
 "ok": false,
@@ -37106,7 +37106,7 @@
 },
 "workable:kaufmanrossin": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Kaufman Rossin",
 "ok": false,
@@ -37114,7 +37114,7 @@
 },
 "workable:kingdom-homes": {
 "added": "2026-11-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Kingdom Homes",
 "ok": false,
@@ -37122,7 +37122,7 @@
 },
 "workable:kpmg-ukraine": {
 "added": "2026-11-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "KPMG in Ukraine",
 "ok": false,
@@ -37130,7 +37130,7 @@
 },
 "workable:ksisters": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Ksisters",
 "ok": false,
@@ -37138,7 +37138,7 @@
 },
 "workable:kuda": {
 "added": "2026-10-21",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Kuda Technologies Ltd",
 "ok": false,
@@ -37146,7 +37146,7 @@
 },
 "workable:lakshyadigitalglobal": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Lakshya Digital",
 "ok": false,
@@ -37154,7 +37154,7 @@
 },
 "workable:lawofficesofsabrinali": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Law Offices of Sabrina Li",
 "ok": false,
@@ -37162,7 +37162,7 @@
 },
 "workable:lengow": {
 "added": "2026-10-06",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Lengow",
 "ok": false,
@@ -37170,7 +37170,7 @@
 },
 "workable:lgbt-great": {
 "added": "2026-11-01",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "LGBT Great",
 "ok": false,
@@ -37178,7 +37178,7 @@
 },
 "workable:liberty-mutual-canada": {
 "added": "2026-11-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Liberty Mutual Canada",
 "ok": false,
@@ -37186,7 +37186,7 @@
 },
 "workable:lokal-app": {
 "added": "2026-10-22",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Lokal App",
 "ok": false,
@@ -37194,7 +37194,7 @@
 },
 "workable:lovebonito": {
 "added": "2026-10-06",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Love, Bonito",
 "ok": false,
@@ -37202,14 +37202,14 @@
 },
 "workable:luminance-1": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Luminance",
 "ok": false,
 "worked": true
 },
 "workable:luxasia": {
 "added": "2026-10-18",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Luxasia",
 "ok": false,
@@ -37217,7 +37217,7 @@
 },
 "workable:manifattura-mario-colombo": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Manifattura Mario Colombo",
 "ok": false,
@@ -37225,7 +37225,7 @@
 },
 "workable:max-borges-agency": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Max Borges Agency",
 "ok": false,
@@ -37233,7 +37233,7 @@
 },
 "workable:mi-homes": {
 "added": "2026-10-11",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Mi Homes",
 "ok": false,
@@ -37241,7 +37241,7 @@
 },
 "workable:middleburycollege": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Middlebury College",
 "ok": false,
@@ -37249,21 +37249,21 @@
 },
 "workable:mila-2": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Montreal Institute for Learning Algorithms",
 "ok": false,
 "worked": true
 },
 "workable:mindex": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Mindex",
 "ok": false,
 "worked": true
 },
 "workable:minerva-marine-official": {
 "added": "2026-10-05",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Minerva Marine Official",
 "ok": false,
@@ -37271,14 +37271,14 @@
 },
 "workable:mistywest": {
 "added": "2026-10-06",
-"fails": 3,
+"fails": 4,
 "name": "MistyWest",
 "ok": false,
 "worked": true
 },
 "workable:monadnock-construction": {
 "added": "2026-11-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Monadnock Construction",
 "ok": false,
@@ -37286,7 +37286,7 @@
 },
 "workable:monarch-quantum": {
 "added": "2026-11-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Monarch Quantum",
 "ok": false,
@@ -37294,7 +37294,7 @@
 },
 "workable:moomoo": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Moomoo",
 "ok": false,
@@ -37302,7 +37302,7 @@
 },
 "workable:morrow-health": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "MORROW & MORROW Medical",
 "ok": false,
@@ -37310,7 +37310,7 @@
 },
 "workable:motor-coach-industries": {
 "added": "2026-11-03",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Motor Coach Industries",
 "ok": false,
@@ -37318,7 +37318,7 @@
 },
 "workable:motork": {
 "added": "2026-10-28",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Motork",
 "ok": false,
@@ -37326,7 +37326,7 @@
 },
 "workable:move-for-hunger": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Move For Hunger",
 "ok": false,
@@ -37334,7 +37334,7 @@
 },
 "workable:murray-company": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Murray Company",
 "ok": false,
@@ -37342,7 +37342,7 @@
 },
 "workable:mvtennis": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Mvtennis",
 "ok": false,
@@ -37350,7 +37350,7 @@
 },
 "workable:mylo-btech": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "mylo",
 "ok": false,
@@ -37358,7 +37358,7 @@
 },
 "workable:nacrecapital": {
 "added": "2026-11-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Nacre Capital",
 "ok": false,
@@ -37366,7 +37366,7 @@
 },
 "workable:nasoft-eg": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Nasoft.eg",
 "ok": false,
@@ -37374,7 +37374,7 @@
 },
 "workable:new-tales": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "New Tales",
 "ok": false,
@@ -37382,7 +37382,7 @@
 },
 "workable:nfi-group-inc": {
 "added": "2026-10-17",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "NFI Group Inc.",
 "ok": false,
@@ -37390,7 +37390,7 @@
 },
 "workable:niis": {
 "added": "2026-10-27",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Niis",
 "ok": false,
@@ -37398,14 +37398,14 @@
 },
 "workable:nuovophotography": {
 "added": "2026-10-20",
-"fails": 3,
+"fails": 4,
 "name": "Nuovo Photography",
 "ok": false,
 "worked": true
 },
 "workable:nus-enterprise": {
 "added": "2026-10-31",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "NUS Enterprise",
 "ok": false,
@@ -37413,7 +37413,7 @@
 },
 "workable:nutpods": {
 "added": "2026-11-04",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Nutpods",
 "ok": false,
@@ -37421,14 +37421,14 @@
 },
 "workable:oceancomm": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "OceanComm",
 "ok": false,
 "worked": true
 },
 "workable:odk-media": {
 "added": "2026-11-27",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "ODK Media",
 "ok": false,
@@ -37436,7 +37436,7 @@
 },
 "workable:ohm-advisors": {
 "added": "2026-11-26",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Ohm Advisors",
 "ok": false,
@@ -37444,14 +37444,14 @@
 },
 "workable:onlogic-inc": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "OnLogic",
 "ok": false,
 "worked": true
 },
 "workable:oppizi": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Oppizi",
 "ok": false,
@@ -37459,7 +37459,7 @@
 },
 "workable:orion-health": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Orion Health",
 "ok": false,
@@ -37467,7 +37467,7 @@
 },
 "workable:otiv": {
 "added": "2026-10-28",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Otiv",
 "ok": false,
@@ -37475,7 +37475,7 @@
 },
 "workable:oue-restaurants-pte-ltd": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Oue Restaurants Pte Ltd",
 "ok": false,
@@ -37483,7 +37483,7 @@
 },
 "workable:pacific-defense": {
 "added": "2026-10-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Pacific Defense",
 "ok": false,
@@ -37491,7 +37491,7 @@
 },
 "workable:pakistan-single-window": {
 "added": "2026-10-05",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Pakistan Single Window",
 "ok": false,
@@ -37499,14 +37499,14 @@
 },
 "workable:palona": {
 "added": "2026-10-05",
-"fails": 3,
+"fails": 4,
 "name": "Palona AI",
 "ok": false,
 "worked": true
 },
 "workable:paragraf-1": {
 "added": "2026-11-21",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Paragraf",
 "ok": false,
@@ -37514,7 +37514,7 @@
 },
 "workable:partechpartners": {
 "added": "2026-10-18",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Partech Partners",
 "ok": false,
@@ -37522,7 +37522,7 @@
 },
 "workable:path-construction": {
 "added": "2026-11-20",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Path Construction",
 "ok": false,
@@ -37530,7 +37530,7 @@
 },
 "workable:pathlight": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Pathlight",
 "ok": false,
@@ -37538,7 +37538,7 @@
 },
 "workable:pathwaycom": {
 "added": "2026-10-06",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Pathway",
 "ok": false,
@@ -37546,7 +37546,7 @@
 },
 "workable:peak-made": {
 "added": "2026-10-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "PeakMade Real Estate",
 "ok": false,
@@ -37554,7 +37554,7 @@
 },
 "workable:peopleworth": {
 "added": "2026-10-24",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Peopleworth",
 "ok": false,
@@ -37562,14 +37562,14 @@
 },
 "workable:perryhomes": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Perry Homes",
 "ok": false,
 "worked": true
 },
 "workable:petroapp": {
 "added": "2026-10-11",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Petroapp",
 "ok": false,
@@ -37577,7 +37577,7 @@
 },
 "workable:pgtek": {
 "added": "2026-10-22",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Pgtek",
 "ok": false,
@@ -37585,7 +37585,7 @@
 },
 "workable:pipeline-gurus": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Pipeline Gurus",
 "ok": false,
@@ -37593,7 +37593,7 @@
 },
 "workable:piraeus-bank": {
 "added": "2026-10-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Piraeus Bank",
 "ok": false,
@@ -37601,7 +37601,7 @@
 },
 "workable:pixlrgroup": {
 "added": "2026-10-05",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Pixlr Group",
 "ok": false,
@@ -37609,7 +37609,7 @@
 },
 "workable:policystreet": {
 "added": "2026-10-13",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Policystreet",
 "ok": false,
@@ -37617,14 +37617,14 @@
 },
 "workable:pony-dot-ai": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "pony.ai",
 "ok": false,
 "worked": true
 },
 "workable:porsche-asia-pacific": {
 "added": "2026-10-22",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Porsche Asia Pacific",
 "ok": false,
@@ -37632,7 +37632,7 @@
 },
 "workable:porsche-cars-gb-ltd": {
 "added": "2026-11-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Porsche Cars GB Ltd",
 "ok": false,
@@ -37640,7 +37640,7 @@
 },
 "workable:premium-merchant-funding-3": {
 "added": "2026-10-22",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Premium Merchant Funding",
 "ok": false,
@@ -37648,7 +37648,7 @@
 },
 "workable:prismplus": {
 "added": "2026-11-06",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "PRISM+",
 "ok": false,
@@ -37656,7 +37656,7 @@
 },
 "workable:progressoft": {
 "added": "2026-10-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "ProgressSoft",
 "ok": false,
@@ -37664,7 +37664,7 @@
 },
 "workable:proper-cloth": {
 "added": "2026-11-26",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Proper Cloth",
 "ok": false,
@@ -37672,7 +37672,7 @@
 },
 "workable:prox-works": {
 "added": "2026-10-11",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Proximity Works",
 "ok": false,
@@ -37680,7 +37680,7 @@
 },
 "workable:pt-link-net-tbk-1": {
 "added": "2026-10-19",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "PT Link Net Tbk",
 "ok": false,
@@ -37688,7 +37688,7 @@
 },
 "workable:qcp-group": {
 "added": "2026-10-28",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "QCP",
 "ok": false,
@@ -37696,7 +37696,7 @@
 },
 "workable:quantis": {
 "added": "2026-11-06",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Quantis",
 "ok": false,
@@ -37704,7 +37704,7 @@
 },
 "workable:quistor": {
 "added": "2026-11-15",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Broadpin",
 "ok": false,
@@ -37712,7 +37712,7 @@
 },
 "workable:rapsodo": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Rapsodo",
 "ok": false,
@@ -37720,7 +37720,7 @@
 },
 "workable:raths-raths-and-johnson": {
 "added": "2026-10-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Raths, Raths & Johnson, Inc.",
 "ok": false,
@@ -37728,14 +37728,14 @@
 },
 "workable:raveaerospace": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "RAVE Aerospace",
 "ok": false,
 "worked": true
 },
 "workable:reaadvisory": {
 "added": "2026-11-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Rea",
 "ok": false,
@@ -37743,7 +37743,7 @@
 },
 "workable:reapra-pte-ltd": {
 "added": "2026-11-27",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "REAPRA PTE. LTD.",
 "ok": false,
@@ -37751,21 +37751,21 @@
 },
 "workable:reasonable": {
 "added": "2026-11-13",
-"fails": 3,
+"fails": 4,
 "name": "Reasonable AI",
 "ok": false,
 "worked": true
 },
 "workable:red-rabbit-robotics": {
 "added": "2026-10-17",
-"fails": 3,
+"fails": 4,
 "name": "Red Rabbit Robotics",
 "ok": false,
 "worked": true
 },
 "workable:redairship": {
 "added": "2026-11-11",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Red Airship",
 "ok": false,
@@ -37773,7 +37773,7 @@
 },
 "workable:redlion-mobility": {
 "added": "2026-10-22",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "RedLion Mobile",
 "ok": false,
@@ -37781,7 +37781,7 @@
 },
 "workable:rentokil-initial": {
 "added": "2026-11-16",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Rentokil Initial",
 "ok": false,
@@ -37789,21 +37789,21 @@
 },
 "workable:resource-innovations": {
 "added": "2026-10-12",
-"fails": 3,
+"fails": 4,
 "name": "Resource Innovations",
 "ok": false,
 "worked": true
 },
 "workable:responsiveads-inc": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "ResponsiveAds",
 "ok": false,
 "worked": true
 },
 "workable:reversinglabs": {
 "added": "2026-10-21",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Reversinglabs",
 "ok": false,
@@ -37811,7 +37811,7 @@
 },
 "workable:riot": {
 "added": "2026-11-13",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Riot",
 "ok": false,
@@ -37819,7 +37819,7 @@
 },
 "workable:rise-robotics": {
 "added": "2026-11-16",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "RISE Robotics",
 "ok": false,
@@ -37827,7 +37827,7 @@
 },
 "workable:risingedgegroup": {
 "added": "2026-10-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Rising Edge Group",
 "ok": false,
@@ -37835,7 +37835,7 @@
 },
 "workable:rmf-engineering-inc": {
 "added": "2026-10-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "RMF Engineering",
 "ok": false,
@@ -37843,7 +37843,7 @@
 },
 "workable:rockford": {
 "added": "2026-11-04",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Rockford",
 "ok": false,
@@ -37851,14 +37851,14 @@
 },
 "workable:rokt": {
 "added": "2026-10-22",
-"fails": 3,
+"fails": 4,
 "name": "Rokt",
 "ok": false,
 "worked": true
 },
 "workable:sapsol-technologies-inc-7": {
 "added": "2026-10-13",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Sapsol Technologies Inc",
 "ok": false,
@@ -37866,7 +37866,7 @@
 },
 "workable:sarmad": {
 "added": "2026-10-25",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Sarmad",
 "ok": false,
@@ -37874,14 +37874,14 @@
 },
 "workable:scout-clean-energy": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Scout Clean Energy",
 "ok": false,
 "worked": true
 },
 "workable:search-fund-accelerator": {
 "added": "2026-11-12",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Search Fund Accelerator",
 "ok": false,
@@ -37889,7 +37889,7 @@
 },
 "workable:secheron-s-dot-a": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "S\u00e9cheron Hasler Group",
 "ok": false,
@@ -37897,7 +37897,7 @@
 },
 "workable:securityriskadvisors": {
 "added": "2026-11-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Securityriskadvisors",
 "ok": false,
@@ -37905,14 +37905,14 @@
 },
 "workable:semios": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "name": "The Semios Group",
 "ok": false,
 "worked": true
 },
 "workable:sentec": {
 "added": "2026-11-20",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Sentec",
 "ok": false,
@@ -37920,7 +37920,7 @@
 },
 "workable:seosherpa": {
 "added": "2026-11-03",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "SEO Sherpa",
 "ok": false,
@@ -37928,7 +37928,7 @@
 },
 "workable:serko-ltd": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Serko Ltd",
 "ok": false,
@@ -37936,7 +37936,7 @@
 },
 "workable:shiftmove": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Shiftmove",
 "ok": false,
@@ -37944,7 +37944,7 @@
 },
 "workable:sideinc": {
 "added": "2026-11-19",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Side",
 "ok": false,
@@ -37952,7 +37952,7 @@
 },
 "workable:singulier": {
 "added": "2026-10-21",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Singulier",
 "ok": false,
@@ -37960,7 +37960,7 @@
 },
 "workable:skeletontech": {
 "added": "2026-11-11",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Skeleton Technologies",
 "ok": false,
@@ -37968,14 +37968,14 @@
 },
 "workable:skygig": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "SkyGig",
 "ok": false,
 "worked": true
 },
 "workable:smartflower-solar-llc": {
 "added": "2026-10-16",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Smartflower Solar Llc",
 "ok": false,
@@ -37983,7 +37983,7 @@
 },
 "workable:smarttechsa": {
 "added": "2026-11-01",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Smarttechsa",
 "ok": false,
@@ -37991,28 +37991,28 @@
 },
 "workable:somerce": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Somerce",
 "ok": false,
 "worked": true
 },
 "workable:sophinea": {
 "added": "2026-10-30",
-"fails": 3,
+"fails": 4,
 "name": "Sophinea",
 "ok": false,
 "worked": true
 },
 "workable:sorting-robotics": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Sorting Robotics",
 "ok": false,
 "worked": true
 },
 "workable:spotawheel": {
 "added": "2026-10-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Spotawheel",
 "ok": false,
@@ -38020,7 +38020,7 @@
 },
 "workable:spt-labtech": {
 "added": "2026-10-21",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "SPT Labtech",
 "ok": false,
@@ -38028,7 +38028,7 @@
 },
 "workable:ssccpas": {
 "added": "2026-10-11",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "SSC Advisors, Inc.",
 "ok": false,
@@ -38036,7 +38036,7 @@
 },
 "workable:steer-group": {
 "added": "2026-10-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Steer",
 "ok": false,
@@ -38044,7 +38044,7 @@
 },
 "workable:stranger-soccer-1": {
 "added": "2026-11-17",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Stranger Soccer",
 "ok": false,
@@ -38052,7 +38052,7 @@
 },
 "workable:streetchildcareers": {
 "added": "2026-11-17",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Street Child",
 "ok": false,
@@ -38060,7 +38060,7 @@
 },
 "workable:studyportals": {
 "added": "2026-11-14",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Studyportals",
 "ok": false,
@@ -38068,7 +38068,7 @@
 },
 "workable:super-soccer-stars": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Super Soccer Stars",
 "ok": false,
@@ -38076,7 +38076,7 @@
 },
 "workable:suri-3": {
 "added": "2026-11-19",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "SURI",
 "ok": false,
@@ -38084,7 +38084,7 @@
 },
 "workable:swank-motion-pictures": {
 "added": "2026-10-05",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Swank Motion Pictures",
 "ok": false,
@@ -38092,7 +38092,7 @@
 },
 "workable:swiftx-express": {
 "added": "2026-10-16",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "SwiftX Inc.",
 "ok": false,
@@ -38100,21 +38100,21 @@
 },
 "workable:synthesisim": {
 "added": "2026-10-30",
-"fails": 3,
+"fails": 4,
 "name": "Synthesis",
 "ok": false,
 "worked": true
 },
 "workable:syntiant": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Syntiant",
 "ok": false,
 "worked": true
 },
 "workable:tamatem": {
 "added": "2026-10-19",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Tamatem",
 "ok": false,
@@ -38122,7 +38122,7 @@
 },
 "workable:tarte-inc": {
 "added": "2026-10-19",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "tarte cosmetics",
 "ok": false,
@@ -38130,7 +38130,7 @@
 },
 "workable:tatucity": {
 "added": "2026-10-19",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Tatu City",
 "ok": false,
@@ -38138,7 +38138,7 @@
 },
 "workable:team-consulting": {
 "added": "2026-11-01",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Team Consulting",
 "ok": false,
@@ -38146,14 +38146,14 @@
 },
 "workable:tecsys": {
 "added": "2026-11-02",
-"fails": 3,
+"fails": 4,
 "name": "Tecsys",
 "ok": false,
 "worked": true
 },
 "workable:teleport-careers": {
 "added": "2026-11-13",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Teleport",
 "ok": false,
@@ -38161,7 +38161,7 @@
 },
 "workable:testronic": {
 "added": "2026-10-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Testronic",
 "ok": false,
@@ -38169,7 +38169,7 @@
 },
 "workable:the-canadian-press": {
 "added": "2026-11-21",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "The Canadian Press",
 "ok": false,
@@ -38177,7 +38177,7 @@
 },
 "workable:the-clean-fight": {
 "added": "2026-11-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "The Clean Fight",
 "ok": false,
@@ -38185,7 +38185,7 @@
 },
 "workable:the-collecting-group": {
 "added": "2026-11-03",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "The Collecting Group",
 "ok": false,
@@ -38193,7 +38193,7 @@
 },
 "workable:the-jean-tweed-centre": {
 "added": "2026-10-12",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "The Jean Tweed Centre",
 "ok": false,
@@ -38201,7 +38201,7 @@
 },
 "workable:theoceanac": {
 "added": "2026-11-27",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Ocean Casino Resort",
 "ok": false,
@@ -38209,7 +38209,7 @@
 },
 "workable:therecoveryvillage": {
 "added": "2026-11-24",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Therecoveryvillage",
 "ok": false,
@@ -38217,7 +38217,7 @@
 },
 "workable:theshipyard": {
 "added": "2026-11-27",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "The Shipyard",
 "ok": false,
@@ -38225,7 +38225,7 @@
 },
 "workable:thorlabs": {
 "added": "2026-11-24",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Thorlabs",
 "ok": false,
@@ -38233,7 +38233,7 @@
 },
 "workable:threenitas": {
 "added": "2026-11-13",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Threenitas",
 "ok": false,
@@ -38241,7 +38241,7 @@
 },
 "workable:titanom-technologies": {
 "added": "2026-10-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Titanom Technologies",
 "ok": false,
@@ -38249,7 +38249,7 @@
 },
 "workable:titanos": {
 "added": "2026-10-10",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Titan OS",
 "ok": false,
@@ -38257,14 +38257,14 @@
 },
 "workable:tmeic-corporation-americas": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "TMEIC",
 "ok": false,
 "worked": true
 },
 "workable:tmgm": {
 "added": "2026-10-15",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Tmgm",
 "ok": false,
@@ -38272,7 +38272,7 @@
 },
 "workable:topfloor-1": {
 "added": "2026-10-13",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Topfloor 1",
 "ok": false,
@@ -38280,7 +38280,7 @@
 },
 "workable:trexquant": {
 "added": "2026-10-13",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Trexquant",
 "ok": false,
@@ -38288,14 +38288,14 @@
 },
 "workable:twgai": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "TWG Global",
 "ok": false,
 "worked": true
 },
 "workable:two95-international-inc-3": {
 "added": "2026-10-08",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Two95 International Inc.",
 "ok": false,
@@ -38303,7 +38303,7 @@
 },
 "workable:ukio": {
 "added": "2026-10-05",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Ukio",
 "ok": false,
@@ -38311,7 +38311,7 @@
 },
 "workable:vessev": {
 "added": "2026-10-18",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Vessev",
 "ok": false,
@@ -38319,7 +38319,7 @@
 },
 "workable:virtuhire": {
 "added": "2026-11-22",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Virtuhire",
 "ok": false,
@@ -38327,7 +38327,7 @@
 },
 "workable:vita-green": {
 "added": "2026-10-30",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Vita Green Health Product Company Limited",
 "ok": false,
@@ -38335,7 +38335,7 @@
 },
 "workable:vivaldi-group": {
 "added": "2026-11-27",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Vivaldi Group",
 "ok": false,
@@ -38343,7 +38343,7 @@
 },
 "workable:vividfront": {
 "added": "2026-11-23",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Vividfront",
 "ok": false,
@@ -38351,7 +38351,7 @@
 },
 "workable:vpsa": {
 "added": "2026-11-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Valor Protection Safety Agency",
 "ok": false,
@@ -38359,28 +38359,28 @@
 },
 "workable:waggoner-financial": {
 "added": "2026-10-30",
-"fails": 3,
+"fails": 4,
 "name": "Waggoner Financial",
 "ok": false,
 "worked": true
 },
 "workable:wallstreetquants": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "WallStreetQuants",
 "ok": false,
 "worked": true
 },
 "workable:waterworth": {
 "added": "2026-10-30",
-"fails": 3,
+"fails": 4,
 "name": "Waterworth",
 "ok": false,
 "worked": true
 },
 "workable:wati-dot-i-o": {
 "added": "2026-11-18",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "WATI.io",
 "ok": false,
@@ -38388,7 +38388,7 @@
 },
 "workable:weatherbys-bank": {
 "added": "2026-10-12",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Weatherbys Banking Group",
 "ok": false,
@@ -38396,7 +38396,7 @@
 },
 "workable:weekday-1": {
 "added": "2026-11-05",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Weekday AI",
 "ok": false,
@@ -38404,7 +38404,7 @@
 },
 "workable:whiteshield": {
 "added": "2026-11-17",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Whiteshield",
 "ok": false,
@@ -38412,7 +38412,7 @@
 },
 "workable:winthrop-technologies": {
 "added": "2026-11-03",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Winthrop Technologies",
 "ok": false,
@@ -38420,7 +38420,7 @@
 },
 "workable:withings": {
 "added": "2026-11-03",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Withings",
 "ok": false,
@@ -38428,7 +38428,7 @@
 },
 "workable:worldfish": {
 "added": "2026-10-25",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Worldfish",
 "ok": false,
@@ -38436,7 +38436,7 @@
 },
 "workable:xcellink": {
 "added": "2026-10-29",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Xcellink Pte Ltd",
 "ok": false,
@@ -38444,7 +38444,7 @@
 },
 "workable:yap-global": {
 "added": "2026-11-01",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "YAP Global",
 "ok": false,
@@ -38452,7 +38452,7 @@
 },
 "workable:yodeck": {
 "added": "2026-10-09",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Yodeck",
 "ok": false,
@@ -38460,14 +38460,14 @@
 },
 "workable:zaber": {
 "added": "2026-10-04",
-"fails": 3,
+"fails": 4,
 "name": "Zaber Technologies",
 "ok": false,
 "worked": true
 },
 "workable:zaincash-jordan": {
 "added": "2026-11-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Zaincash Jordan",
 "ok": false,
@@ -38475,7 +38475,7 @@
 },
 "workable:zaintech": {
 "added": "2026-10-18",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Zaintech",
 "ok": false,
@@ -38483,7 +38483,7 @@
 },
 "workable:zoomo": {
 "added": "2026-10-07",
-"fails": 3,
+"fails": 4,
 "from": "survey",
 "name": "Zoomo",
 "ok": false,
@@ -38552,7 +38552,7 @@
 },
 "workday:aah/wd5/External": {
 "added": "2026-10-05",
-"fails": 54,
+"fails": 55,
 "from": "survey",
 "name": "Atrium Health",
 "ok": false,
@@ -39364,7 +39364,7 @@
 },
 "workday:alto/wd1/fuzehealthcareersite": {
 "added": "2026-10-05",
-"fails": 31,
+"fails": 32,
 "from": "survey",
 "name": "Alto Pharmacy (Fuzehealthcareersite)",
 "ok": false,
@@ -40163,7 +40163,7 @@
 },
 "workday:athene/wd5/apollononpubliccareersite": {
 "added": "2026-10-05",
-"fails": 67,
+"fails": 68,
 "from": "survey",
 "name": "Athene",
 "ok": false,
@@ -46371,7 +46371,7 @@
 },
 "workday:globalhr/wd5/Private_Posting_No_TMP": {
 "added": "2026-10-04",
-"fails": 11,
+"fails": 12,
 "name": "RTX",
 "ok": false,
 "worked": true
@@ -46571,7 +46571,7 @@
 },
 "workday:greenheckgroup/wd5/external": {
 "added": "2026-10-04",
-"fails": 18,
+"fails": 19,
 "name": "Greenheck Group",
 "ok": false,
 "worked": true
@@ -47049,18 +47049,18 @@
 },
 "workday:hempel/wd3/careersnolink": {
 "added": "2026-10-05",
-"fails": 1,
+"fails": 0,
 "from": "survey",
 "name": "Hempel",
-"ok": false,
+"ok": true,
 "worked": true
 },
 "workday:hempel/wd3/hempelcareers": {
 "added": "2026-10-05",
-"fails": 1,
+"fails": 0,
 "from": "survey",
 "name": "Hempel",
-"ok": false,
+"ok": true,
 "worked": true
 },
 "workday:hendrick/wd5/HMSCareers": {
@@ -47081,7 +47081,7 @@
 },
 "workday:hengeler/wd502/HM-Careers-Business-Services": {
 "added": "2026-10-05",
-"fails": 7,
+"fails": 8,
 "from": "survey",
 "name": "Hengeler (HM Careers Business Services)",
 "ok": false,
@@ -47806,10 +47806,10 @@
 },
 "workday:imcoinvest/wd3/IMCO": {
 "added": "2026-10-05",
-"fails": 1,
+"fails": 0,
 "from": "survey",
 "name": "Investment Management Corporation of Ontario",
-"ok": false,
+"ok": true,
 "worked": true
 },
 "workday:imeg/wd1/Imeg_Careers": {
@@ -48005,7 +48005,7 @@
 },
 "workday:intel/wd1/en-us": {
 "added": "2026-11-29",
-"fails": 2,
+"fails": 3,
 "name": "Intel",
 "ok": false
 },
@@ -49343,7 +49343,7 @@
 },
 "workday:loganhealth/wd1/logan_careers": {
 "added": "2026-10-05",
-"fails": 46,
+"fails": 47,
 "from": "survey",
 "name": "Quality, Compassionate Care For All",
 "ok": false,
@@ -49367,10 +49367,10 @@
 },
 "workday:lombardodier/wd3/lombard_odier_careers": {
 "added": "2026-10-05",
-"fails": 1,
+"fails": 0,
 "from": "survey",
 "name": "Lombardodier",
-"ok": false,
+"ok": true,
 "worked": true
 },
 "workday:lonza/wd3/lonza_careers": {
@@ -49678,7 +49678,7 @@
 },
 "workday:marmon/wd501/Marmon_MSIP_Internships": {
 "added": "2026-10-04",
-"fails": 43,
+"fails": 44,
 "name": "Marmon Holdings",
 "ok": false,
 "worked": true
@@ -50316,7 +50316,7 @@
 },
 "workday:mii/wd5/universityrecruiting": {
 "added": "2026-10-21",
-"fails": 91,
+"fails": 92,
 "name": "MiTek",
 "ok": false,
 "worked": true
@@ -51685,7 +51685,7 @@
 },
 "workday:nxp/wd3/careers": {
 "added": "2026-10-05",
-"fails": 54,
+"fails": 55,
 "name": "NXP Semiconductors",
 "ok": false,
 "worked": true
@@ -52070,8 +52070,14 @@
 },
 "workday:osv-cci/wd1/CCICareers": {
 "added": "2026-11-29",
-"fails": 2,
+"fails": 3,
 "name": "Castleton Commodities International",
+"ok": false
+},
+"workday:osv-edf/wd5/Confidential": {
+"added": "2026-11-29",
+"fails": 1,
+"name": "Environmental Defense Fund",
 "ok": false
 },
 "workday:otis/wd504/rec_ext_gateway": {
@@ -54133,7 +54139,7 @@
 },
 "workday:ryan/wd1/Students-Graduates": {
 "added": "2026-10-04",
-"fails": 37,
+"fails": 38,
 "name": "Ryan",
 "ok": false,
 "worked": true
@@ -54266,6 +54272,18 @@
 "name": "Salesforce",
 "ok": true,
 "worked": true
+},
+"workday:sallie-mae/wd5/Careers": {
+"added": "2026-11-29",
+"fails": 1,
+"name": "Sallie Mae",
+"ok": false
+},
+"workday:sallie-mae/wd5/careers": {
+"added": "2026-11-29",
+"fails": 1,
+"name": "Sallie Mae",
+"ok": false
 },
 "workday:salvationarmy/wd3/Salvos": {
 "added": "2026-10-31",
@@ -57887,7 +57905,7 @@
 },
 "workday:vhr_fhlbdm/wd5/careers": {
 "added": "2026-11-29",
-"fails": 1,
+"fails": 2,
 "name": "Federal Home Loan Bank of Des Moines",
 "ok": false
 },
