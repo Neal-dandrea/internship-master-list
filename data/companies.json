@@ -2098,6 +2098,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:green-tree-school-and-services": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Green Tree School & Services",
+"ok": true,
+"worked": true
+},
 "ashby:gritt": {
 "added": "2026-10-04",
 "fails": 0,
@@ -13297,6 +13305,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:quintoandar": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Grupo QuintoAndar",
+"ok": true,
+"worked": true
+},
 "greenhouse:quixquantumbv": {
 "added": "2026-10-05",
 "fails": 0,
@@ -13956,6 +13972,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Sendbird",
+"ok": true,
+"worked": true
+},
+"greenhouse:senecaholdingscorpinternship": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Senecaholdingscorpinternship",
 "ok": true,
 "worked": true
 },
@@ -16208,6 +16232,14 @@
 "ok": true,
 "worked": true
 },
+"icims:careers-americafirst": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "America First Credit Union",
+"ok": true,
+"worked": true
+},
 "icims:careers-americanaddictioncenters": {
 "added": "2026-10-05",
 "fails": 0,
@@ -16371,6 +16403,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Austinpcc",
+"ok": true,
+"worked": true
+},
+"icims:careers-avantus": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Avantus",
 "ok": true,
 "worked": true
 },
@@ -24064,6 +24104,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Powerex Corp.",
+"ok": true,
+"worked": true
+},
+"lever:ppfa": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Planned Parenthood Federation of America",
 "ok": true,
 "worked": true
 },
@@ -33243,6 +33291,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/AME1123ASEM/07f12c2c-f20e-42f2-b442-dbab6fe420be": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/ANA1003ALOG/a4de26ba-aa2d-4502-9d0f-577ea07dc7ca": {
 "added": "2026-10-05",
 "fails": 0,
@@ -35106,6 +35162,14 @@
 },
 "ukg:recruiting.ultipro.com/TOL1001TOLMA/d1569a66-00f5-4887-b2a9-048c2d9169a7": {
 "added": "2026-10-05",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/TOR1003TCAI2/1a3761a6-d04c-48fb-abb5-beac6bd39773": {
+"added": "2026-11-30",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -41643,6 +41707,14 @@
 "ok": true,
 "worked": true
 },
+"workday:cabinetworksgroup/wd1/cabinetworksgroupcareers": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Cabinetworks Group",
+"ok": true,
+"worked": true
+},
 "workday:cableone/wd1/Cable_One_External_Careers": {
 "added": "2026-11-15",
 "fails": 0,
@@ -42951,6 +43023,22 @@
 "fails": 0,
 "from": "survey",
 "name": "Colonial Pipeline Company",
+"ok": true,
+"worked": true
+},
+"workday:columbiasportswearcompany/wd5/CSC_Careers": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Columbia Sportswear Company",
+"ok": true,
+"worked": true
+},
+"workday:columbiasportswearcompany/wd5/Columbia_Career_Site": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Columbia Sportswear Company",
 "ok": true,
 "worked": true
 },
@@ -45813,6 +45901,14 @@
 "ok": true,
 "worked": true
 },
+"workday:frontiereconomics/wd3/Frontier_Economics_Careers": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Frontier Economics",
+"ok": true,
+"worked": true
+},
 "workday:frostbank/wd5/External": {
 "added": "2026-10-05",
 "fails": 0,
@@ -47794,6 +47890,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Little Caesars Enterprises",
+"ok": true,
+"worked": true
+},
+"workday:illumina/wd1/illumina-careers": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Illumina",
 "ok": true,
 "worked": true
 },
@@ -51190,6 +51294,14 @@
 "ok": true,
 "worked": true
 },
+"workday:newbraunfels/wd12/conb": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "New Braunfels",
+"ok": true,
+"worked": true
+},
 "workday:newperkinelmer/wd1/External": {
 "added": "2026-11-24",
 "fails": 0,
@@ -52066,6 +52178,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Otis",
+"ok": true,
+"worked": true
+},
+"workday:otppb/wd3/OntarioTeachers_Careers": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Ontario Teachers' Pension Plan",
 "ok": true,
 "worked": true
 },
@@ -54015,6 +54135,14 @@
 "ok": true,
 "worked": true
 },
+"workday:rollsroyce/wd3/workexperience": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Rollsroyce",
+"ok": true,
+"worked": true
+},
 "workday:rosendin/wd1/Careers": {
 "added": "2026-10-05",
 "fails": 0,
@@ -55333,6 +55461,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Ssrmining",
+"ok": true,
+"worked": true
+},
+"workday:stagecoach/wd3/external": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Stagecoach",
 "ok": true,
 "worked": true
 },
@@ -58277,6 +58413,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Wcbalberta",
+"ok": true,
+"worked": true
+},
+"workday:wealthenhancement/wd1/WEG_Careers": {
+"added": "2026-11-30",
+"fails": 0,
+"from": "survey",
+"name": "Wealthenhancement",
 "ok": true,
 "worked": true
 },
