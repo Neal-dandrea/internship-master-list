@@ -6911,6 +6911,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:anydesk": {
+"added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "Anydesk",
+"ok": true,
+"worked": true
+},
 "greenhouse:aon3d": {
 "added": "2026-11-20",
 "fails": 0,
@@ -7495,6 +7503,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:bees": {
+"added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "Bees",
+"ok": true,
+"worked": true
+},
 "greenhouse:berkshiregroupllc": {
 "added": "2026-11-03",
 "fails": 0,
@@ -7895,6 +7911,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Caddell Construction",
+"ok": true,
+"worked": true
+},
+"greenhouse:calicolabs": {
+"added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "Calico",
 "ok": true,
 "worked": true
 },
@@ -9055,6 +9079,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:engelhart": {
+"added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "Engelhart",
+"ok": true,
+"worked": true
+},
 "greenhouse:engineersgate": {
 "added": "2026-10-05",
 "fails": 0,
@@ -9795,6 +9827,14 @@
 "fails": 0,
 "from": "survey",
 "name": "General Assembly",
+"ok": true,
+"worked": true
+},
+"greenhouse:generalatlantic": {
+"added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "General Atlantic",
 "ok": true,
 "worked": true
 },
@@ -13349,6 +13389,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Raisin",
+"ok": true,
+"worked": true
+},
+"greenhouse:range": {
+"added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "Range",
 "ok": true,
 "worked": true
 },
@@ -17439,6 +17487,14 @@
 "added": "2026-10-05",
 "fails": 0,
 "name": "Hexagon AB",
+"ok": true,
+"worked": true
+},
+"icims:careers-hhmlp": {
+"added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "Hersha Hospitality Management LP",
 "ok": true,
 "worked": true
 },
@@ -24332,6 +24388,14 @@
 "ok": true,
 "worked": true
 },
+"lever:rovio-2": {
+"added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "Rovio",
+"ok": true,
+"worked": true
+},
 "lever:runlaminar": {
 "added": "2026-10-16",
 "fails": 0,
@@ -27466,6 +27530,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Fa Eqcd Saasfaprod1",
+"ok": true,
+"worked": true
+},
+"oracle:fa-eqec-saasfaprod1.fa.ocs.oraclecloud.com/cx_2": {
+"added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "St. Peter's Health",
 "ok": true,
 "worked": true
 },
@@ -35210,6 +35282,14 @@
 },
 "ukg:recruiting.ultipro.com/TWI1003TRPCL/549d8e05-4389-4190-918a-67a08cb620d8": {
 "added": "2026-10-25",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/UNI1028MUSHG/3f59b518-eaf0-4878-9367-d9d5411872f9": {
+"added": "2026-12-02",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -51291,6 +51371,14 @@
 "added": "2026-10-28",
 "fails": 0,
 "name": "New Balance",
+"ok": true,
+"worked": true
+},
+"workday:newbelgium/wd108/NBBCareers": {
+"added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "Newbelgium",
 "ok": true,
 "worked": true
 },
