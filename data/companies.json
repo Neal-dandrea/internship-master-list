@@ -890,6 +890,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:blacksmith": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Blacksmith",
+"ok": true,
+"worked": true
+},
 "ashby:bliro": {
 "added": "2026-10-05",
 "fails": 0,
@@ -13054,6 +13062,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:portwest": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Portwest",
+"ok": true,
+"worked": true
+},
 "greenhouse:powerdigitalmarketing": {
 "added": "2026-10-05",
 "fails": 0,
@@ -14730,6 +14746,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:tactilemedical": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Tactilemedical",
+"ok": true,
+"worked": true
+},
 "greenhouse:takealotcom": {
 "added": "2026-10-05",
 "fails": 0,
@@ -14928,6 +14952,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Dutchie",
+"ok": true,
+"worked": true
+},
+"greenhouse:thefloridapanthers": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "The Florida Panthers",
 "ok": true,
 "worked": true
 },
@@ -19378,6 +19410,14 @@
 "ok": true,
 "worked": true
 },
+"icims:careersen-itt-inc": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "ITT Inc.",
+"ok": true,
+"worked": true
+},
 "icims:careersen-mackenziefinancial": {
 "added": "2026-10-05",
 "fails": 0,
@@ -20471,6 +20511,14 @@
 "fails": 0,
 "from": "survey",
 "name": "NANA Regional Corporation",
+"ok": true,
+"worked": true
+},
+"icims:nursingcareers-bayfronthealth": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Orlando Health",
 "ok": true,
 "worked": true
 },
@@ -23321,6 +23369,14 @@
 "ok": true,
 "worked": true
 },
+"lever:getmidas": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Midas",
+"ok": true,
+"worked": true
+},
 "lever:gettyimages": {
 "added": "2026-10-05",
 "fails": 0,
@@ -24647,6 +24703,14 @@
 "added": "2026-10-30",
 "fails": 0,
 "name": "Strada Education Foundation",
+"ok": true,
+"worked": true
+},
+"lever:strategicgears": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Strategic Gears",
 "ok": true,
 "worked": true
 },
@@ -28663,6 +28727,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:hcre.fa.us2.oraclecloud.com/CX_3001": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Hcre (CX_3001)",
+"ok": true,
+"worked": true
+},
 "oracle:hcri.fa.em2.oraclecloud.com/CX_1": {
 "added": "2026-10-05",
 "fails": 0,
@@ -31781,6 +31853,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:ValterraPlatinum1": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Valterra Platinum",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:VariosystemsAG": {
 "added": "2026-10-05",
 "fails": 0,
@@ -31945,6 +32025,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Agency",
+"ok": true,
+"worked": true
+},
+"smartrecruiters:al-goodbody": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "A&L Goodbody",
 "ok": true,
 "worked": true
 },
@@ -33864,6 +33952,14 @@
 "fails": 0,
 "from": "survey",
 "name": "EOS Hospitality",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/ERB1000ERBE/4f22042e-8f8e-4ae0-8cd3-a7a2ad563d04": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
 "ok": true,
 "worked": true
 },
@@ -44342,6 +44438,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Drinkpak",
+"ok": true,
+"worked": true
+},
+"workday:driscolls/wd5/driscolls": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Driscoll's",
 "ok": true,
 "worked": true
 },
@@ -58001,6 +58105,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "Vermeer",
+"ok": true,
+"worked": true
+},
+"workday:vernon/wd10/Vernon-Career_EXT": {
+"added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Vernon EXT",
 "ok": true,
 "worked": true
 },
