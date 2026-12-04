@@ -1179,6 +1179,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:code-metal": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Code Metal",
+"ok": true,
+"worked": true
+},
 "ashby:coderabbit": {
 "added": "2026-11-26",
 "fails": 0,
@@ -3764,6 +3772,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:podium-automation": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Podium Automation",
+"ok": true,
+"worked": true
+},
 "ashby:polene-paris": {
 "added": "2026-11-05",
 "fails": 0,
@@ -4051,6 +4067,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "Replit",
+"ok": true,
+"worked": true
+},
+"ashby:rescale": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Rescale",
 "ok": true,
 "worked": true
 },
@@ -12137,6 +12161,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:moltonbrown": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Moltonbrown",
+"ok": true,
+"worked": true
+},
 "greenhouse:momentenergy": {
 "added": "2026-10-04",
 "fails": 0,
@@ -15096,6 +15128,14 @@
 "ok": false,
 "worked": true
 },
+"greenhouse:thunes": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Thunes",
+"ok": true,
+"worked": true
+},
 "greenhouse:tide": {
 "added": "2026-10-05",
 "fails": 0,
@@ -16550,6 +16590,14 @@
 "ok": true,
 "worked": true
 },
+"icims:careers-bayfronthealth": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Orlando Health",
+"ok": true,
+"worked": true
+},
 "icims:careers-bdobelgium": {
 "added": "2026-10-05",
 "fails": 0,
@@ -17041,6 +17089,14 @@
 "fails": 0,
 "from": "survey",
 "name": "DiDi Global",
+"ok": true,
+"worked": true
+},
+"icims:careers-dillingheating": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Dillingheating",
 "ok": true,
 "worked": true
 },
@@ -19653,6 +19709,14 @@
 "ok": true,
 "worked": true
 },
+"icims:datasciencecareers-analysisgroup": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Datasciencecareers Analysisgroup",
+"ok": true,
+"worked": true
+},
 "icims:du-emeacareers-trinseo": {
 "added": "2026-10-05",
 "fails": 0,
@@ -19940,6 +20004,14 @@
 "ok": true,
 "worked": true
 },
+"icims:globalcareers-cotiviti": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Cotiviti",
+"ok": true,
+"worked": true
+},
 "icims:globalcareers-ice": {
 "added": "2026-10-24",
 "fails": 0,
@@ -20116,6 +20188,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Internal Marzetti",
+"ok": true,
+"worked": true
+},
+"icims:internal-vtgdefense": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Internal Vtgdefense",
 "ok": true,
 "worked": true
 },
@@ -23455,6 +23535,14 @@
 "ok": true,
 "worked": true
 },
+"lever:gushwork": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Gushwork",
+"ok": true,
+"worked": true
+},
 "lever:harrisonst": {
 "added": "2026-10-05",
 "fails": 0,
@@ -24612,11 +24700,27 @@
 "ok": true,
 "worked": true
 },
+"lever:sonatype": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Sonatype",
+"ok": true,
+"worked": true
+},
 "lever:sophos": {
 "added": "2026-10-18",
 "fails": 0,
 "from": "survey",
 "name": "Sophos",
+"ok": true,
+"worked": true
+},
+"lever:soum": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Soum",
 "ok": true,
 "worked": true
 },
@@ -26619,6 +26723,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:ekcm.fa.us6.oraclecloud.com/CX": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Ekcm",
+"ok": true,
+"worked": true
+},
 "oracle:ekez.fa.em2.oraclecloud.com/CX_1": {
 "added": "2026-10-05",
 "fails": 0,
@@ -28129,6 +28241,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Fa Evly Saasfaprod1",
+"ok": true,
+"worked": true
+},
+"oracle:fa-evmb-saasfaprod1.fa.ocs.oraclecloud.com/cx_1": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "SOH",
 "ok": true,
 "worked": true
 },
@@ -31249,6 +31369,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "M3USA",
+"ok": true,
+"worked": true
+},
+"smartrecruiters:MAZARS": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Mazars",
 "ok": true,
 "worked": true
 },
@@ -36103,6 +36231,14 @@
 "fails": 0,
 "from": "survey",
 "name": "APIVITA S.A",
+"ok": true,
+"worked": true
+},
+"workable:apm-monaco": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "APM Monaco",
 "ok": true,
 "worked": true
 },
@@ -59014,6 +59150,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Wnc",
+"ok": true,
+"worked": true
+},
+"workday:wofford/wd5/Wofford": {
+"added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Wofford",
 "ok": true,
 "worked": true
 },
