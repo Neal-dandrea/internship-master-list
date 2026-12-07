@@ -1977,6 +1977,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:futrue-neuroscience": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Futrue Neuroscience",
+"ok": true,
+"worked": true
+},
 "ashby:g2": {
 "added": "2026-10-04",
 "fails": 0,
@@ -16149,6 +16157,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:ww": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Weight Watchers",
+"ok": true,
+"worked": true
+},
 "greenhouse:xai": {
 "added": "2026-10-04",
 "fails": 1,
@@ -16343,6 +16359,14 @@
 "ok": true,
 "worked": true
 },
+"icims:caicareers-mastec": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Caicareers Mastec",
+"ok": true,
+"worked": true
+},
 "icims:campus-americas": {
 "added": "2026-10-05",
 "fails": 0,
@@ -16495,6 +16519,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Ajiusa",
+"ok": true,
+"worked": true
+},
+"icims:careers-alcami": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Alcami",
 "ok": true,
 "worked": true
 },
@@ -18763,6 +18795,14 @@
 "ok": true,
 "worked": true
 },
+"icims:careers-rmrgroup": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "The RMR Group",
+"ok": true,
+"worked": true
+},
 "icims:careers-roeslein": {
 "added": "2026-10-05",
 "fails": 0,
@@ -20928,6 +20968,14 @@
 "ok": true,
 "worked": true
 },
+"icims:rscareers-jaggaer": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Rscareers Jaggaer",
+"ok": true,
+"worked": true
+},
 "icims:salaried-allanmyers": {
 "added": "2026-10-05",
 "fails": 0,
@@ -22563,6 +22611,14 @@
 "ok": true,
 "worked": true
 },
+"lever:NuvoAir": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Nuvoair",
+"ok": true,
+"worked": true
+},
 "lever:Packmatic": {
 "added": "2026-10-05",
 "fails": 0,
@@ -22599,6 +22655,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Virtus",
+"ok": true,
+"worked": true
+},
+"lever:Wayground": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Wayground (formerly Quizizz)",
 "ok": true,
 "worked": true
 },
@@ -34700,6 +34764,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/HAT1001TCFC/27b0e372-73f2-4cc3-9fc6-8036ad31940e": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/HAW1002HAWTH/00f46cc2-cbba-4ea8-b35a-4a21e4d97ed2": {
 "added": "2026-10-05",
 "fails": 0,
@@ -35415,6 +35487,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/POL1006/c0e3f015-388f-2bf6-e3ac-af081fcad685": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "PM Hotel Group",
 "ok": true,
 "worked": true
 },
