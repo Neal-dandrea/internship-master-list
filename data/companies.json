@@ -1969,6 +1969,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:furo": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Furo",
+"ok": true,
+"worked": true
+},
 "ashby:fuser": {
 "added": "2026-10-05",
 "fails": 0,
@@ -2415,6 +2423,14 @@
 "added": "2026-10-21",
 "fails": 0,
 "name": "Illumio",
+"ok": true,
+"worked": true
+},
+"ashby:imagineart": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Imagineart",
 "ok": true,
 "worked": true
 },
@@ -8601,6 +8617,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:commerceiq": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Commerceiq",
+"ok": true,
+"worked": true
+},
 "greenhouse:communitymanager": {
 "added": "2026-10-05",
 "fails": 0,
@@ -9238,6 +9262,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Engineers Gate",
+"ok": true,
+"worked": true
+},
+"greenhouse:englishcanada": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "LAPORTE L.E.I.",
 "ok": true,
 "worked": true
 },
@@ -14557,6 +14589,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:sonymusiccareersbelgium": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Sonymusiccareersbelgium",
+"ok": true,
+"worked": true
+},
 "greenhouse:sonymusicde": {
 "added": "2026-10-19",
 "fails": 0,
@@ -14570,6 +14610,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Sony Music Global Job Board",
+"ok": true,
+"worked": true
+},
+"greenhouse:sonymusicinternshipsus": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Sony Music Entertainment Internship Program (US)",
 "ok": true,
 "worked": true
 },
@@ -17065,6 +17113,14 @@
 "ok": true,
 "worked": true
 },
+"icims:careers-centralhealth": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Central Health",
+"ok": true,
+"worked": true
+},
 "icims:careers-centricbrands": {
 "added": "2026-10-05",
 "fails": 0,
@@ -17239,6 +17295,14 @@
 "ok": true,
 "worked": true
 },
+"icims:careers-cretex": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Cretex",
+"ok": true,
+"worked": true
+},
 "icims:careers-cummingselec": {
 "added": "2026-10-05",
 "fails": 0,
@@ -17251,6 +17315,14 @@
 "added": "2026-10-05",
 "fails": 0,
 "name": "Daktronics",
+"ok": true,
+"worked": true
+},
+"icims:careers-dartmouth-hitchcock": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Dartmouth Health",
 "ok": true,
 "worked": true
 },
@@ -17551,6 +17623,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Framatome North America",
+"ok": true,
+"worked": true
+},
+"icims:careers-fsg": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Facility Solutions Group",
 "ok": true,
 "worked": true
 },
@@ -19309,6 +19389,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Touro",
+"ok": true,
+"worked": true
+},
+"icims:careers-tradeupsoutheastregion": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Tradeupsoutheastregion",
 "ok": true,
 "worked": true
 },
@@ -27886,6 +27974,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:exzj.fa.us8.oraclecloud.com/CX_1": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Exzj",
+"ok": true,
+"worked": true
+},
 "oracle:fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/CX": {
 "added": "2026-10-05",
 "fails": 0,
@@ -32299,6 +32395,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:StowGroup": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "stow Group",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:SyngentaGroup": {
 "added": "2026-10-05",
 "fails": 0,
@@ -32932,6 +33036,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Elixirmultinational",
+"ok": true,
+"worked": true
+},
+"smartrecruiters:emcocorporation": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "EMCO Corporation",
 "ok": true,
 "worked": true
 },
@@ -35506,6 +35618,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/PRE1013/2524fa4b-e70c-1991-ade1-49de7e5b6823": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/QSA1000QSAC/d1dee834-9977-44db-8afd-d97fd6e60e44": {
 "added": "2026-10-05",
 "fails": 0,
@@ -35863,6 +35983,14 @@
 "fails": 0,
 "from": "survey",
 "name": "TechnoServe",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/TEC1011TPML/4e76433f-6af3-4f9a-8d94-ef4d96ad1501": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
 "ok": true,
 "worked": true
 },
@@ -36908,6 +37036,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Benchmark Utility Services",
+"ok": true,
+"worked": true
+},
+"workable:bestex-research": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "BestEx Research",
 "ok": true,
 "worked": true
 },
@@ -43519,6 +43655,14 @@
 "from": "survey",
 "name": "NASA Jet Propulsion Laboratory",
 "ok": false,
+"worked": true
+},
+"workday:cityofburlington/wd10/cob": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "City of Burlington",
+"ok": true,
 "worked": true
 },
 "workday:cityofgainesville/wd5/careers": {
@@ -53087,6 +53231,14 @@
 "ok": false,
 "worked": true
 },
+"workday:ourhrconnect/wd501/cgsadmin": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Ourhrconnect",
+"ok": true,
+"worked": true
+},
 "workday:ourhrconnect/wd501/pgba": {
 "added": "2026-11-03",
 "fails": 1,
@@ -54154,6 +54306,14 @@
 "ok": false,
 "worked": true
 },
+"workday:quadreal/wd10/QuadReal": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Quadreal",
+"ok": true,
+"worked": true
+},
 "workday:qualifacts/wd5/Qualifacts_External_Careers": {
 "added": "2026-10-05",
 "fails": 1,
@@ -54868,6 +55028,14 @@
 "from": "survey",
 "name": "RMIT University (Job On Campus)",
 "ok": false,
+"worked": true
+},
+"workday:rmit/wd3/rmit_careers": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "RMIT University",
+"ok": true,
 "worked": true
 },
 "workday:robeco/wd3/robecoexternalcareers": {
