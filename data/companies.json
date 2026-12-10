@@ -3188,6 +3188,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:miodottore": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Miodottore",
+"ok": true,
+"worked": true
+},
 "ashby:mistral.ai": {
 "added": "2026-10-04",
 "fails": 0,
@@ -3546,6 +3554,14 @@
 "added": "2026-10-28",
 "fails": 0,
 "name": "One Robot",
+"ok": true,
+"worked": true
+},
+"ashby:onestock": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Onestock",
 "ok": true,
 "worked": true
 },
@@ -8682,6 +8698,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:compasshealthcenter": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Compass Health Center",
+"ok": true,
+"worked": true
+},
 "greenhouse:compeerfinancial": {
 "added": "2026-10-04",
 "fails": 0,
@@ -9357,6 +9381,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Ensco",
+"ok": true,
+"worked": true
+},
+"greenhouse:enscointernships": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "ENSCO - Internships",
 "ok": true,
 "worked": true
 },
@@ -15734,6 +15766,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:unisonhomeownershipinvestors": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Unisonhomeownershipinvestors",
+"ok": true,
+"worked": true
+},
 "greenhouse:unitedmedia": {
 "added": "2026-10-06",
 "fails": 0,
@@ -16014,6 +16054,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Voyager Technologies",
+"ok": true,
+"worked": true
+},
+"greenhouse:vtex": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Vtex",
 "ok": true,
 "worked": true
 },
@@ -16643,6 +16691,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Ahrc",
+"ok": true,
+"worked": true
+},
+"icims:careers-aireon": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Aireon",
 "ok": true,
 "worked": true
 },
@@ -20062,6 +20118,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Collegerecruitment Barrios",
+"ok": true,
+"worked": true
+},
+"icims:community-jerseystem": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Opportunities at JerseySTEM",
 "ok": true,
 "worked": true
 },
@@ -23578,6 +23642,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Dilitrust",
+"ok": true,
+"worked": true
+},
+"lever:disher": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Disher",
 "ok": true,
 "worked": true
 },
@@ -28155,6 +28227,14 @@
 "fails": 0,
 "from": "survey",
 "name": "FHH",
+"ok": true,
+"worked": true
+},
+"oracle:fa-enlf-saasfaprod1.fa.ocs.oraclecloud.com/CX": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Fa Enlf Saasfaprod1",
 "ok": true,
 "worked": true
 },
@@ -34208,6 +34288,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/AIR1013ATSG/7f7953dc-22ab-4b56-ad7a-2fe1ad00de22": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "ABX Air",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/ALE1006ALEF/8809ff6f-fb60-47a7-81af-6d15e92a801b": {
 "added": "2026-11-21",
 "fails": 0,
@@ -34634,6 +34722,14 @@
 },
 "ukg:recruiting.ultipro.com/CPG1000CPGIN/253dc3cc-aea8-42ff-86ba-cdc25366d931": {
 "added": "2026-10-21",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/CRA1005CCMH/2288cfd6-b30d-ce0b-abed-b3c9da0c8f6c": {
+"added": "2026-12-09",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -36301,6 +36397,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/VER1029VERST/287eabe5-fc1d-4aae-9289-b84db68b9b09": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/VIC1003/11134378-1d50-0a15-afaf-715c22796301": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36788,6 +36892,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Adia",
+"ok": true,
+"worked": true
+},
+"workable:adzuna-2": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "Adzuna",
 "ok": true,
 "worked": true
 },
