@@ -8403,6 +8403,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:chaosindustries": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "CHAOS Industries",
+"ok": true,
+"worked": true
+},
 "greenhouse:chargepoint": {
 "added": "2026-10-05",
 "fails": 0,
@@ -9904,6 +9912,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Fortitude Re",
+"ok": true,
+"worked": true
+},
+"greenhouse:forwardnetworks": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Forward Networks",
 "ok": true,
 "worked": true
 },
@@ -12550,6 +12566,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:mse": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Mse",
+"ok": true,
+"worked": true
+},
 "greenhouse:msfcareers": {
 "added": "2026-10-04",
 "fails": 0,
@@ -14993,6 +15017,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Stripe",
+"ok": true,
+"worked": true
+},
+"greenhouse:strongpointpartners": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Strongpoint Partners",
 "ok": true,
 "worked": true
 },
@@ -18369,6 +18401,14 @@
 "ok": true,
 "worked": true
 },
+"icims:careers-lowesfoods": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Lowes Foods Grocery Stores",
+"ok": true,
+"worked": true
+},
 "icims:careers-lse-srmc": {
 "added": "2026-11-05",
 "fails": 0,
@@ -19058,6 +19098,14 @@
 "fails": 0,
 "from": "survey",
 "name": "The RoviSys Company",
+"ok": true,
+"worked": true
+},
+"icims:careers-rrsc": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Roto-Rooter",
 "ok": true,
 "worked": true
 },
@@ -20396,6 +20444,14 @@
 "fails": 0,
 "from": "survey",
 "name": "The Friedkin Group",
+"ok": true,
+"worked": true
+},
+"icims:external-corp-teldta": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "TDS",
 "ok": true,
 "worked": true
 },
@@ -23769,6 +23825,14 @@
 "ok": true,
 "worked": true
 },
+"lever:emersoncollective": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Emerson Collective",
+"ok": true,
+"worked": true
+},
 "lever:emilyslist": {
 "added": "2026-10-05",
 "fails": 0,
@@ -26968,6 +27032,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Resideo",
+"ok": true,
+"worked": true
+},
+"oracle:ehxr.fa.us2.oraclecloud.com/City-of-Atlanta-Careers": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "City Of Atlanta Careers",
 "ok": true,
 "worked": true
 },
@@ -34432,6 +34504,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/BAN1010/e9066a66-c3b9-e25c-d036-116705c05e46": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/BAN1018BINT/980e35bf-5bad-4e4f-843c-f4fa92966a79": {
 "added": "2026-10-05",
 "fails": 0,
@@ -41040,6 +41120,14 @@
 "ok": true,
 "worked": true
 },
+"workday:aptive/wd1/aptive": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Aptive",
+"ok": true,
+"worked": true
+},
 "workday:aquilacapital/wd3/AquilaCapital": {
 "added": "2026-10-05",
 "fails": 2,
@@ -46887,6 +46975,14 @@
 "ok": false,
 "worked": true
 },
+"workday:fmc/wd12/FMC": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "FMC Corporation",
+"ok": true,
+"worked": true
+},
 "workday:fmr/wd1/FidelityCareers": {
 "added": "2026-10-09",
 "fails": 2,
@@ -47768,6 +47864,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Glwater",
+"ok": true,
+"worked": true
+},
+"workday:gmh/wd12/External_Careers": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Gmh",
 "ok": true,
 "worked": true
 },
@@ -55783,6 +55887,14 @@
 "ok": false,
 "worked": true
 },
+"workday:sanimax/wd3/sanimaxext": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Sanimax",
+"ok": true,
+"worked": true
+},
 "workday:sanofi/wd3/SanofiCareers": {
 "added": "2026-10-04",
 "fails": 2,
@@ -55911,6 +56023,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Scripps",
+"ok": true,
+"worked": true
+},
+"workday:sculptor/wd12/Sculptor_External_Career_Site": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Sculptor",
 "ok": true,
 "worked": true
 },
