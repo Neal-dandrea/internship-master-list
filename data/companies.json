@@ -833,6 +833,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:bayesianhealth": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Bayesian Health, Inc.",
+"ok": true,
+"worked": true
+},
 "ashby:beaconsoftware": {
 "added": "2026-10-04",
 "fails": 91,
@@ -1972,6 +1980,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Fourth Power",
+"ok": true,
+"worked": true
+},
+"ashby:fr": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Maya HTT",
 "ok": true,
 "worked": true
 },
@@ -3713,6 +3729,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:pelico": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Pelico",
+"ok": true,
+"worked": true
+},
 "ashby:pennylane": {
 "added": "2026-11-05",
 "fails": 0,
@@ -4299,6 +4323,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Satispay",
+"ok": true,
+"worked": true
+},
+"ashby:scaler": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Scaler",
 "ok": true,
 "worked": true
 },
@@ -16192,6 +16224,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:westernveterinarypartnersllc": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Western Veterinary Partners, LLC",
+"ok": true,
+"worked": true
+},
 "greenhouse:wfclainc": {
 "added": "2026-10-16",
 "fails": 0,
@@ -19490,6 +19530,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Steel Dynamics, Inc.",
+"ok": true,
+"worked": true
+},
+"icims:careers-supportuw": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "the Wisconsin Foundation and Alumni Association (WFAA)",
 "ok": true,
 "worked": true
 },
@@ -24311,6 +24359,14 @@
 "ok": true,
 "worked": true
 },
+"lever:idt": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Idt",
+"ok": true,
+"worked": true
+},
 "lever:ifm-us": {
 "added": "2026-10-04",
 "fails": 0,
@@ -27751,6 +27807,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:emqz.fa.us2.oraclecloud.com/CX_1": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Wayne County",
+"ok": true,
+"worked": true
+},
 "oracle:enmv.fa.us2.oraclecloud.com/CX_1": {
 "added": "2026-10-05",
 "fails": 0,
@@ -28639,6 +28703,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "TriNet",
+"ok": true,
+"worked": true
+},
 "oracle:fa-etjb-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
 "added": "2026-10-05",
 "fails": 0,
@@ -29031,6 +29103,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Flagler",
+"ok": true,
+"worked": true
+},
+"oracle:fa-ewca-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "University of Maine System",
 "ok": true,
 "worked": true
 },
@@ -35525,6 +35605,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/MID1003MPGMC/b543272c-6aa5-4c16-b238-3529df79927e": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/MID1029MISO/362b6b1d-f1c3-46f5-9554-4aa90e2bda64": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36253,6 +36341,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/SUN1006SUNCO/3020793f-3cf2-47ed-a5c3-081d69391773": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/SUP1006SPTR/faf78e82-f25d-4212-be7e-8458e882f616": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36391,6 +36487,14 @@
 },
 "ukg:recruiting.ultipro.com/TRI1018/2172ba69-3733-a300-e248-8c98670ef85b": {
 "added": "2026-10-08",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/TRI1024TCWS/c44d6f56-663c-48a3-beb2-2e454b73c362": {
+"added": "2026-12-12",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -47999,6 +48103,14 @@
 "ok": false,
 "worked": true
 },
+"workday:grda/wd12/External": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Grda",
+"ok": true,
+"worked": true
+},
 "workday:greatamerica/wd12/greatamericacareers": {
 "added": "2026-10-04",
 "fails": 0,
@@ -48769,6 +48881,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Honorhealth",
+"ok": true,
+"worked": true
+},
+"workday:hotelbedsgroup/wd3/hbg_careers": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Hotelbedsgroup",
 "ok": true,
 "worked": true
 },
@@ -56954,6 +57074,14 @@
 "ok": true,
 "worked": true
 },
+"workday:starfish/wd501/Careers": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Torch Technologies",
+"ok": true,
+"worked": true
+},
 "workday:starrcompanies/wd1/careers": {
 "added": "2026-10-05",
 "fails": 2,
@@ -58262,6 +58390,14 @@
 "fails": 2,
 "name": "TransUnion",
 "ok": false,
+"worked": true
+},
+"workday:transwestern/wd1/TWCareers": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Transwestern",
+"ok": true,
 "worked": true
 },
 "workday:travelers/wd5/External": {
