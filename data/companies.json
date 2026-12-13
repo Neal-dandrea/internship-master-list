@@ -2135,6 +2135,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:goodie-ai": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Goodie AI",
+"ok": true,
+"worked": true
+},
 "ashby:goodlord": {
 "added": "2026-10-14",
 "fails": 0,
@@ -6519,6 +6527,14 @@
 "ok": true,
 "worked": true
 },
+"eightfold:trinet.eightfold.ai|": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "TriNet",
+"ok": true,
+"worked": true
+},
 "eightfold:ukg.eightfold.ai|": {
 "added": "2026-10-06",
 "fails": 0,
@@ -7167,6 +7183,14 @@
 "added": "2026-11-20",
 "fails": 0,
 "name": "AON3D",
+"ok": true,
+"worked": true
+},
+"greenhouse:apaleo": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Apaleo",
 "ok": true,
 "worked": true
 },
@@ -8924,6 +8948,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:datacamp": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Datacamp",
+"ok": true,
+"worked": true
+},
 "greenhouse:datacor": {
 "added": "2026-10-04",
 "fails": 0,
@@ -10167,6 +10199,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:generalproximity": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "General Proximity",
+"ok": true,
+"worked": true
+},
 "greenhouse:genevatrading": {
 "added": "2026-10-04",
 "fails": 0,
@@ -11232,6 +11272,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:intradiem": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Intradiem",
+"ok": true,
+"worked": true
+},
 "greenhouse:intrinsicdevelopment": {
 "added": "2026-10-05",
 "fails": 0,
@@ -12049,6 +12097,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:lyellimmunopharma": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Lyell Immunopharma",
+"ok": true,
+"worked": true
+},
 "greenhouse:lyft": {
 "added": "2026-10-05",
 "fails": 0,
@@ -12574,6 +12630,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:motive": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Motive",
+"ok": true,
+"worked": true
+},
 "greenhouse:mpn": {
 "added": "2026-10-05",
 "fails": 0,
@@ -12950,6 +13014,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Oakhilladvisors",
+"ok": true,
+"worked": true
+},
+"greenhouse:obracapitalinc": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Obracapitalinc",
 "ok": true,
 "worked": true
 },
@@ -13733,6 +13805,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "QuEra Computing",
+"ok": true,
+"worked": true
+},
+"greenhouse:quinstreet": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Quinstreet",
 "ok": true,
 "worked": true
 },
@@ -14798,6 +14878,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Sotheby's",
+"ok": true,
+"worked": true
+},
+"greenhouse:sourcemeridian": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Sourcemeridian",
 "ok": true,
 "worked": true
 },
@@ -20479,6 +20567,14 @@
 "ok": true,
 "worked": true
 },
+"icims:external-array": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "TDS",
+"ok": true,
+"worked": true
+},
 "icims:external-canoncareers": {
 "added": "2026-10-05",
 "fails": 0,
@@ -20909,6 +21005,14 @@
 "fails": 0,
 "from": "survey",
 "name": "JMP Statistical Discovery",
+"ok": true,
+"worked": true
+},
+"icims:jmpglobal-sas": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "JMP",
 "ok": true,
 "worked": true
 },
@@ -23239,6 +23343,14 @@
 "ok": true,
 "worked": true
 },
+"lever:artera-2": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Artera",
+"ok": true,
+"worked": true
+},
 "lever:arundellodge": {
 "added": "2026-10-12",
 "fails": 0,
@@ -23792,6 +23904,14 @@
 "added": "2026-12-09",
 "fails": 0,
 "name": "HRL Laboratories",
+"ok": true,
+"worked": true
+},
+"lever:doonails": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Doonails",
 "ok": true,
 "worked": true
 },
@@ -24894,6 +25014,14 @@
 "fails": 0,
 "from": "survey",
 "name": "One Impression",
+"ok": true,
+"worked": true
+},
+"lever:openx": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Openx",
 "ok": true,
 "worked": true
 },
@@ -27088,6 +27216,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Resideo",
+"ok": true,
+"worked": true
+},
+"oracle:ehxr.fa.us2.oraclecloud.com/CX_1": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "City Of Atlanta",
 "ok": true,
 "worked": true
 },
@@ -30440,6 +30576,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Omicron Iadzgs",
+"ok": true,
+"worked": true
+},
+"oracle:tulane-ibqejb.fa.ocs.oraclecloud.com/cx_2": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Tulane",
 "ok": true,
 "worked": true
 },
@@ -35271,6 +35415,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/GRI1004GHSC/f5d979ef-386f-4469-8178-a3801183d063": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/GZA1000GZAE/4e8d2f3c-fad9-4c18-aa44-0e2f64a9bc41": {
 "added": "2026-10-05",
 "fails": 0,
@@ -35959,6 +36111,14 @@
 },
 "ukg:recruiting.ultipro.com/PER1024TPRR/0bdb3fe3-3e6f-4027-bd0c-2fab56710606": {
 "added": "2026-10-08",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/PHI1011PEADY/f2d6c1a3-913f-40de-9058-e3aac5ea1baf": {
+"added": "2026-12-13",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -37060,6 +37220,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Ackerherz",
+"ok": true,
+"worked": true
+},
+"workable:acorn-product-development": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Acorn Product Development, Inc.",
 "ok": true,
 "worked": true
 },
@@ -48042,6 +48210,14 @@
 "ok": true,
 "worked": true
 },
+"workday:goosehead/wd503/Careers": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Goosehead Insurance",
+"ok": true,
+"worked": true
+},
 "workday:gorbel/wd501/gorbelcareers": {
 "added": "2026-10-05",
 "fails": 0,
@@ -58276,6 +58452,14 @@
 "from": "survey",
 "name": "Tollgroup",
 "ok": false,
+"worked": true
+},
+"workday:tomtailorgroup/wd502/TomTailor": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Tomtailorgroup",
+"ok": true,
 "worked": true
 },
 "workday:topgolf/wd501/TopgolfCareers": {
