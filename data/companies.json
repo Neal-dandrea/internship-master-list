@@ -1133,6 +1133,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:cerebras": {
+"added": "2026-12-14",
+"fails": 0,
+"from": "survey",
+"name": "Cerebras",
+"ok": true,
+"worked": true
+},
 "ashby:certa": {
 "added": "2026-10-28",
 "fails": 0,
@@ -7379,6 +7387,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:aspireinternaljobboard": {
+"added": "2026-12-14",
+"fails": 0,
+"from": "survey",
+"name": "Aspire Employment Opportunities",
+"ok": true,
+"worked": true
+},
 "greenhouse:assuredguaranty": {
 "added": "2026-10-04",
 "fails": 0,
@@ -7984,6 +8000,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Braineffectjobs",
+"ok": true,
+"worked": true
+},
+"greenhouse:braskem": {
+"added": "2026-12-14",
+"fails": 0,
+"from": "survey",
+"name": "Braskem",
 "ok": true,
 "worked": true
 },
@@ -13908,6 +13932,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Recursion",
+"ok": true,
+"worked": true
+},
+"greenhouse:redapt": {
+"added": "2026-12-14",
+"fails": 0,
+"from": "survey",
+"name": "Redapt",
 "ok": true,
 "worked": true
 },
@@ -25854,6 +25886,14 @@
 "ok": true,
 "worked": true
 },
+"lever:until": {
+"added": "2026-12-14",
+"fails": 0,
+"from": "survey",
+"name": "UntilLabs",
+"ok": true,
+"worked": true
+},
 "lever:upscale-ai": {
 "added": "2026-10-23",
 "fails": 0,
@@ -33810,6 +33850,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Itsecurityct1",
+"ok": true,
+"worked": true
+},
+"smartrecruiters:ixigo": {
+"added": "2026-12-14",
+"fails": 0,
+"from": "survey",
+"name": "Ixigo",
 "ok": true,
 "worked": true
 },
@@ -45974,6 +46022,14 @@
 "ok": false,
 "worked": true
 },
+"workday:dynata/wd108/careers": {
+"added": "2026-12-14",
+"fails": 0,
+"from": "survey",
+"name": "Dynata",
+"ok": true,
+"worked": true
+},
 "workday:dyson/wd3/dyson_careers": {
 "added": "2026-10-05",
 "fails": 1,
@@ -56563,6 +56619,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Shepherd",
+"ok": true,
+"worked": true
+},
+"workday:sibelco/wd502/Sibelco-Careers": {
+"added": "2026-12-14",
+"fails": 0,
+"from": "survey",
+"name": "Sibelco",
 "ok": true,
 "worked": true
 },
