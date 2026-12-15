@@ -3099,6 +3099,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:maya-htt": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Maya HTT",
+"ok": true,
+"worked": true
+},
 "ashby:mechanize": {
 "added": "2026-10-05",
 "fails": 0,
@@ -8150,6 +8158,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:butternutbox": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Butternut Box",
+"ok": true,
+"worked": true
+},
 "greenhouse:bvpanalyst": {
 "added": "2026-11-06",
 "fails": 0,
@@ -9333,6 +9349,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:eaglebusinesscredit": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Eaglebusinesscredit",
+"ok": true,
+"worked": true
+},
 "greenhouse:earlycareers-px": {
 "added": "2026-12-06",
 "fails": 0,
@@ -10235,6 +10259,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "Geneva Trading",
+"ok": true,
+"worked": true
+},
+"greenhouse:geniussports": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Genius Sports",
 "ok": true,
 "worked": true
 },
@@ -11426,6 +11458,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Jencap",
+"ok": true,
+"worked": true
+},
+"greenhouse:jennikayne": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Jennikayne",
 "ok": true,
 "worked": true
 },
@@ -12871,6 +12911,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Nextiva",
+"ok": true,
+"worked": true
+},
+"greenhouse:nflcareers": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "The National Football League",
 "ok": true,
 "worked": true
 },
@@ -27064,6 +27112,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:efuq.fa.us6.oraclecloud.com/CX_1": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Hilton Grand Vacations",
+"ok": true,
+"worked": true
+},
 "oracle:egay.fa.us6.oraclecloud.com/CX_1": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36053,6 +36109,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/ORA1000OLCC/17560d62-b19a-4c09-9909-fe2b9c713df3": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/ORI1005ORIH/9c612edc-0163-4cc2-b9e9-6cff2b3f9796": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36183,6 +36247,14 @@
 },
 "ukg:recruiting.ultipro.com/PIL1003PNAI/916ab5e0-bc26-4b04-ae0d-7f8b7a349fec": {
 "added": "2026-10-05",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/PIN1011PTCI/62d5acb3-ac57-4867-bb7d-c06ae19f8d37": {
+"added": "2026-12-15",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -41647,6 +41719,14 @@
 "from": "survey",
 "name": "Asd",
 "ok": false,
+"worked": true
+},
+"workday:ashland/wd12/AshlandCareers1": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Ashland",
+"ok": true,
 "worked": true
 },
 "workday:asmglobal/wd1/careers": {
@@ -52509,6 +52589,14 @@
 "ok": false,
 "worked": true
 },
+"workday:msfoca/wd103/artsen_zonder_grenzen": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Artsen Zonder Grenzen",
+"ok": true,
+"worked": true
+},
 "workday:msiexpress/wd5/MSI_Express_External_Careers": {
 "added": "2026-10-11",
 "fails": 0,
@@ -54493,6 +54581,14 @@
 "ok": false,
 "worked": true
 },
+"workday:pinebridge/wd5/pinebridge_career_site": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "PineBridge Investments",
+"ok": true,
+"worked": true
+},
 "workday:pinerest/wd5/PineRest": {
 "added": "2026-10-05",
 "fails": 0,
@@ -56290,6 +56386,14 @@
 "from": "survey",
 "name": "Sartorius",
 "ok": false,
+"worked": true
+},
+"workday:savista/wd1/savista": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Savista",
+"ok": true,
 "worked": true
 },
 "workday:saxobank/wd3/careeratsaxobank": {
@@ -60909,6 +61013,14 @@
 "from": "survey",
 "name": "UFC\u00ae",
 "ok": false,
+"worked": true
+},
+"workday:wwwinc/wd1/WWW": {
+"added": "2026-12-15",
+"fails": 0,
+"from": "survey",
+"name": "Wolverine World Wide",
+"ok": true,
 "worked": true
 },
 "workday:wycokck/wd1/recexternalcareers": {
