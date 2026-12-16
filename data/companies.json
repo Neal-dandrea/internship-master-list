@@ -441,6 +441,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:aleph": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Aleph",
+"ok": true,
+"worked": true
+},
 "ashby:alephalpha": {
 "added": "2026-10-05",
 "fails": 0,
@@ -3560,6 +3568,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:omaze": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Omaze",
+"ok": true,
+"worked": true
+},
 "ashby:omegga": {
 "added": "2026-10-05",
 "fails": 0,
@@ -5072,6 +5088,14 @@
 "fails": 0,
 "from": "survey",
 "name": "United Talent Agency",
+"ok": true,
+"worked": true
+},
+"ashby:universe": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Universe",
 "ok": true,
 "worked": true
 },
@@ -7371,6 +7395,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:asana": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Asana",
+"ok": true,
+"worked": true
+},
 "greenhouse:ascendtogether": {
 "added": "2026-10-05",
 "fails": 0,
@@ -8838,6 +8870,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Constructortech",
+"ok": true,
+"worked": true
+},
+"greenhouse:corcepttherapeutics": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Corcept Therapeutics",
 "ok": true,
 "worked": true
 },
@@ -11698,6 +11738,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:keyfactorinccampusrecruiting": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Keyfactorinccampusrecruiting",
+"ok": true,
+"worked": true
+},
 "greenhouse:khaite": {
 "added": "2026-10-25",
 "fails": 0,
@@ -13253,6 +13301,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Openfertility",
+"ok": true,
+"worked": true
+},
+"greenhouse:openfx": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Openfx",
 "ok": true,
 "worked": true
 },
@@ -20591,6 +20647,14 @@
 "ok": true,
 "worked": true
 },
+"icims:engineering-bi-conservices": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Engineering Bi Conservices",
+"ok": true,
+"worked": true
+},
 "icims:engineeringproduct-yelp": {
 "added": "2026-11-22",
 "fails": 0,
@@ -25605,6 +25669,14 @@
 "ok": true,
 "worked": true
 },
+"lever:silhouette": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "DNAM Brands",
+"ok": true,
+"worked": true
+},
 "lever:singerlewak": {
 "added": "2026-10-05",
 "fails": 0,
@@ -25782,6 +25854,14 @@
 "added": "2026-11-17",
 "fails": 0,
 "name": "Syntax",
+"ok": true,
+"worked": true
+},
+"lever:tahoebio-ai": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Tahoe Therapeutics",
 "ok": true,
 "worked": true
 },
@@ -27403,6 +27483,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:einj.fa.us6.oraclecloud.com/CX_1": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Allegheny Intermediate Unit Career Site",
+"ok": true,
+"worked": true
+},
 "oracle:eipn.fa.us2.oraclecloud.com/CX_1": {
 "added": "2026-10-16",
 "fails": 0,
@@ -28331,6 +28419,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Clean Harbors",
+"ok": true,
+"worked": true
+},
+"oracle:epyz.fa.us2.oraclecloud.com/CX_1": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "NemoursCareerSite",
 "ok": true,
 "worked": true
 },
@@ -32651,6 +32747,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Oceanagold",
+"ok": true,
+"worked": true
+},
+"smartrecruiters:Oterra1": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Oterra",
 "ok": true,
 "worked": true
 },
@@ -45566,6 +45670,14 @@
 "ok": false,
 "worked": true
 },
+"workday:deloitteie/wd3/early_careers": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Deloitteie",
+"ok": true,
+"worked": true
+},
 "workday:demegroup/wd3/careers_external": {
 "added": "2026-10-05",
 "fails": 2,
@@ -49486,6 +49598,14 @@
 "ok": false,
 "worked": true
 },
+"workday:hytt/wd5/HighwayTransportCareers": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Hytt",
+"ok": true,
+"worked": true
+},
 "workday:hyva/wd3/HyvaGroup": {
 "added": "2026-10-11",
 "fails": 0,
@@ -50496,6 +50616,14 @@
 "ok": true,
 "worked": true
 },
+"workday:kauffman/wd1/external": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Kauffman",
+"ok": true,
+"worked": true
+},
 "workday:kawarrick/wd5/Kaiser_Aluminum_Warrick_careers": {
 "added": "2026-10-05",
 "fails": 0,
@@ -50540,6 +50668,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Kenco Management Services",
+"ok": true,
+"worked": true
+},
+"workday:kencrest/wd12/KenCrest": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Kencrest",
 "ok": true,
 "worked": true
 },
@@ -50792,6 +50928,14 @@
 "fails": 0,
 "from": "survey",
 "name": "KSM",
+"ok": true,
+"worked": true
+},
+"workday:kumc/wd5/kumc-jobs": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "University of Kansas Medical Center",
 "ok": true,
 "worked": true
 },
@@ -54175,6 +54319,14 @@
 "ok": true,
 "worked": true
 },
+"workday:pacourts/wd5/PACourts": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Pacourts",
+"ok": true,
+"worked": true
+},
 "workday:pacs/wd108/pacs": {
 "added": "2026-10-05",
 "fails": 0,
@@ -56078,6 +56230,14 @@
 "from": "survey",
 "name": "Rpcinc",
 "ok": false,
+"worked": true
+},
+"workday:rpcinc/wd1/rpc": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "RPC, INC",
+"ok": true,
 "worked": true
 },
 "workday:rrhs/wd5/RRH": {
