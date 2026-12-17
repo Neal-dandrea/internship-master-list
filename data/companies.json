@@ -355,6 +355,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:achira": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Achira",
+"ok": true,
+"worked": true
+},
 "ashby:adaptivesecurity": {
 "added": "2026-11-13",
 "fails": 0,
@@ -414,6 +422,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Airbound",
+"ok": true,
+"worked": true
+},
+"ashby:airspace-intelligence.com": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Air Space Intelligence",
 "ok": true,
 "worked": true
 },
@@ -1227,6 +1243,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Cluely",
+"ok": true,
+"worked": true
+},
+"ashby:cobot": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Collaborative Robotics",
 "ok": true,
 "worked": true
 },
@@ -2148,6 +2172,22 @@
 "fails": 0,
 "from": "survey",
 "name": "Glow25",
+"ok": true,
+"worked": true
+},
+"ashby:goaly": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Goaly",
+"ok": true,
+"worked": true
+},
+"ashby:golinks": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Golinks",
 "ok": true,
 "worked": true
 },
@@ -3536,6 +3576,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Oceanus Marine Technologies",
+"ok": true,
+"worked": true
+},
+"ashby:odin": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Odin",
 "ok": true,
 "worked": true
 },
@@ -5182,6 +5230,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Vertical Semiconductor",
+"ok": true,
+"worked": true
+},
+"ashby:vessl-ai": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Vessl Ai",
 "ok": true,
 "worked": true
 },
@@ -9316,6 +9372,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:dropbox": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Dropbox",
+"ok": true,
+"worked": true
+},
 "greenhouse:drweng": {
 "added": "2026-10-04",
 "fails": 0,
@@ -9936,6 +10000,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "Five Rings Capital",
+"ok": true,
+"worked": true
+},
+"greenhouse:flaconi": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Flaconi",
 "ok": true,
 "worked": true
 },
@@ -13427,6 +13499,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Panthalassa",
+"ok": true,
+"worked": true
+},
+"greenhouse:pantheonpublic": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Pantheon Ventures Careers",
 "ok": true,
 "worked": true
 },
@@ -17315,6 +17395,14 @@
 "ok": true,
 "worked": true
 },
+"icims:careers-benaroyaresearch": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Benaroya Research Institute",
+"ok": true,
+"worked": true
+},
 "icims:careers-benjaminmoore": {
 "added": "2026-10-05",
 "fails": 0,
@@ -17878,6 +17966,14 @@
 "fails": 0,
 "from": "survey",
 "name": "E3Federalsolutions",
+"ok": true,
+"worked": true
+},
+"icims:careers-eaglepicher": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "EaglePicher Technologies",
 "ok": true,
 "worked": true
 },
@@ -19616,6 +19712,14 @@
 "ok": true,
 "worked": true
 },
+"icims:careers-spencersandspirit": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Spencer's and Spirit Halloween",
+"ok": true,
+"worked": true
+},
 "icims:careers-springswindowfashions": {
 "added": "2026-10-05",
 "fails": 0,
@@ -20077,6 +20181,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Wisenbaker Builder Services, Inc.",
+"ok": true,
+"worked": true
+},
+"icims:careers-wd40company": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "WD-40 Company",
 "ok": true,
 "worked": true
 },
@@ -24966,6 +25078,14 @@
 "ok": true,
 "worked": true
 },
+"lever:milhouseinc": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Milhouse Engineering and Construction, Inc.",
+"ok": true,
+"worked": true
+},
 "lever:mirego": {
 "added": "2026-10-04",
 "fails": 0,
@@ -27395,6 +27515,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:ehtv.fa.em2.oraclecloud.com/CX_1": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Mycronic",
+"ok": true,
+"worked": true
+},
 "oracle:ehxr.fa.us2.oraclecloud.com/CX_1": {
 "added": "2026-12-13",
 "fails": 0,
@@ -27804,6 +27932,14 @@
 },
 "oracle:ekcm.fa.us6.oraclecloud.com/CX": {
 "added": "2026-12-04",
+"fails": 0,
+"from": "survey",
+"name": "Ekcm",
+"ok": true,
+"worked": true
+},
+"oracle:ekcm.fa.us6.oraclecloud.com/CX_1": {
+"added": "2026-12-17",
 "fails": 0,
 "from": "survey",
 "name": "Ekcm",
@@ -32318,6 +32454,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:IndianaUniversityFoundation": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Indiana University Foundation",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:InfiniteQuant": {
 "added": "2026-10-04",
 "fails": 0,
@@ -35697,6 +35841,14 @@
 },
 "ukg:recruiting.ultipro.com/HOC10001BFLO/21121b32-5e02-47fe-b087-ed7f2f363892": {
 "added": "2026-10-05",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/HOL1002HPHM/be27b89b-3cb9-491f-a1b0-42f8b077a9dd": {
+"added": "2026-12-17",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -43362,6 +43514,14 @@
 "ok": true,
 "worked": true
 },
+"workday:brooklynpubliclibrary/wd12/bpl": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Brooklyn Public Library",
+"ok": true,
+"worked": true
+},
 "workday:brooksauto/wd1/Brooks_External_Site": {
 "added": "2026-10-05",
 "fails": 1,
@@ -43849,6 +44009,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Caresource",
+"ok": true,
+"worked": true
+},
+"workday:carharttwip/wd103/carharttwip": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Carhartt WIP",
 "ok": true,
 "worked": true
 },
@@ -44584,6 +44752,14 @@
 "ok": true,
 "worked": true
 },
+"workday:claytonhomes/wd1/vanderbilt": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Claytonhomes",
+"ok": true,
+"worked": true
+},
 "workday:clc/wd115/external": {
 "added": "2026-10-30",
 "fails": 0,
@@ -44695,6 +44871,14 @@
 "fails": 2,
 "name": "Continental Resources",
 "ok": false,
+"worked": true
+},
+"workday:clunegc/wd12/CluneGC": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Clunegc",
+"ok": true,
 "worked": true
 },
 "workday:cmcmarkets/wd3/CMC_Markets_Careers": {
