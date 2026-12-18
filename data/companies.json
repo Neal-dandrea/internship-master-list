@@ -597,6 +597,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:angi": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Angi",
+"ok": true,
+"worked": true
+},
 "ashby:antaiventures": {
 "added": "2026-10-05",
 "fails": 0,
@@ -2305,6 +2313,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:handshake": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Handshake",
+"ok": true,
+"worked": true
+},
 "ashby:happyrobot.ai": {
 "added": "2026-10-08",
 "fails": 0,
@@ -3502,6 +3518,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:nory": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Nory",
+"ok": true,
+"worked": true
+},
 "ashby:nory-co": {
 "added": "2026-11-13",
 "fails": 0,
@@ -4532,6 +4556,14 @@
 "added": "2026-10-20",
 "fails": 0,
 "name": "Sierra",
+"ok": true,
+"worked": true
+},
+"ashby:silnahealth.com": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Silna Health",
 "ok": true,
 "worked": true
 },
@@ -8995,6 +9027,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "Cresta",
+"ok": true,
+"worked": true
+},
+"greenhouse:crewmeister": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "ATOSS Aloud GmbH - Crewmeister",
 "ok": true,
 "worked": true
 },
@@ -16046,6 +16086,14 @@
 "fails": 0,
 "from": "survey",
 "name": "True Anomaly",
+"ok": true,
+"worked": true
+},
+"greenhouse:truemedia": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Truemedia",
 "ok": true,
 "worked": true
 },
@@ -27320,6 +27368,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:efuq.fa.us6.oraclecloud.com/HiltonGrandVacations": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Efuq",
+"ok": true,
+"worked": true
+},
 "oracle:egay.fa.us6.oraclecloud.com/CX_1": {
 "added": "2026-10-05",
 "fails": 0,
@@ -27751,6 +27807,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Hilltop Holdings",
+"ok": true,
+"worked": true
+},
+"oracle:ejnh.fa.em2.oraclecloud.com/CX_1": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Oxford Nanopore Technologies",
 "ok": true,
 "worked": true
 },
@@ -34276,6 +34340,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:maricichhealth": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Maricichhealth",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:masdar": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36341,6 +36413,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/OLD1006ODECO/fa9997b5-438a-4511-a8c8-a23717f127b3": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/OLY1003OYP/0994b40b-350b-4a1b-83f4-412ca2878c38": {
 "added": "2026-10-25",
 "fails": 0,
@@ -36815,6 +36895,14 @@
 },
 "ukg:recruiting.ultipro.com/SOU1043SWF/cd4cc6be-5e48-4f5e-b258-70fc16d0d484": {
 "added": "2026-10-10",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/SPR1005/17902b3d-1500-1fbc-82f1-12a85d5288ed": {
+"added": "2026-12-18",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -39217,6 +39305,14 @@
 "ok": true,
 "worked": true
 },
+"workable:minderacraft": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Mindera",
+"ok": true,
+"worked": true
+},
 "workable:mindex": {
 "added": "2026-10-04",
 "fails": 0,
@@ -39543,6 +39639,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Pgtek",
+"ok": true,
+"worked": true
+},
+"workable:phaea": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "PH\u0100EA",
 "ok": true,
 "worked": true
 },
@@ -40130,6 +40234,14 @@
 "ok": true,
 "worked": true
 },
+"workable:the-brydon-group": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "The Brydon Group",
+"ok": true,
+"worked": true
+},
 "workable:the-canadian-press": {
 "added": "2026-11-21",
 "fails": 0,
@@ -40409,6 +40521,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Xcellink Pte Ltd",
+"ok": true,
+"worked": true
+},
+"workable:xtremax-pte-ltd": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Xtremax Pte. Ltd.",
 "ok": true,
 "worked": true
 },
@@ -48663,6 +48783,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Gorbel",
+"ok": true,
+"worked": true
+},
+"workday:gormanusa/wd501/Gorman": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Gormanusa",
 "ok": true,
 "worked": true
 },
