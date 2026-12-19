@@ -4559,6 +4559,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:sifflet": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Sifflet",
+"ok": true,
+"worked": true
+},
 "ashby:silnahealth.com": {
 "added": "2026-12-18",
 "fails": 0,
@@ -4887,6 +4895,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Taktile",
+"ok": true,
+"worked": true
+},
+"ashby:tandempv": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Tandem PV",
 "ok": true,
 "worked": true
 },
@@ -6762,6 +6778,14 @@
 "fails": 0,
 "from": "survey",
 "name": "A16Z",
+"ok": true,
+"worked": true
+},
+"greenhouse:a24": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "A24",
 "ok": true,
 "worked": true
 },
@@ -9248,6 +9272,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Democracy Forward",
+"ok": true,
+"worked": true
+},
+"greenhouse:densityai": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Densityai",
 "ok": true,
 "worked": true
 },
@@ -12108,6 +12140,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:leolabsinc": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "LeoLabs",
+"ok": true,
+"worked": true
+},
 "greenhouse:levelworks": {
 "added": "2026-11-22",
 "fails": 0,
@@ -13765,6 +13805,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:powerx": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Powerx",
+"ok": true,
+"worked": true
+},
 "greenhouse:ppco": {
 "added": "2026-10-05",
 "fails": 0,
@@ -13826,6 +13874,14 @@
 "fails": 61,
 "name": "Pretium",
 "ok": false,
+"worked": true
+},
+"greenhouse:pricefox": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Pricefox",
+"ok": true,
 "worked": true
 },
 "greenhouse:privateequityinsights": {
@@ -14038,6 +14094,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Quantiq",
+"ok": true,
+"worked": true
+},
+"greenhouse:quantumspacellc": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Quantum Space",
 "ok": true,
 "worked": true
 },
@@ -16110,6 +16174,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Trust Automation",
+"ok": true,
+"worked": true
+},
+"greenhouse:trustbank": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Trust Bank",
 "ok": true,
 "worked": true
 },
@@ -26002,6 +26074,14 @@
 "ok": true,
 "worked": true
 },
+"lever:streck": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Streck, LLC",
+"ok": true,
+"worked": true
+},
 "lever:suger": {
 "added": "2026-10-05",
 "fails": 175,
@@ -27452,6 +27532,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Choctaw Nation of Oklahoma",
+"ok": true,
+"worked": true
+},
+"oracle:egsd.fa.us2.oraclecloud.com/CX": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "The State Bar of California",
 "ok": true,
 "worked": true
 },
@@ -36245,6 +36333,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/MUS1002MOMA/9dbfa465-a36a-46c3-b31e-4929830ab266": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Museum of Modern Art",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/MVB1000MVBB/a8eb1ed7-abf0-43da-9691-cac953d44b43": {
 "added": "2026-10-05",
 "fails": 0,
@@ -37724,6 +37820,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Aesen Group",
+"ok": true,
+"worked": true
+},
+"workable:agcp": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "AG Consulting Partners, Inc.",
 "ok": true,
 "worked": true
 },
@@ -42590,6 +42694,14 @@
 "ok": false,
 "worked": true
 },
+"workday:babelgroup/wd103/REC_External_Career_Site": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Babelgroup",
+"ok": true,
+"worked": true
+},
 "workday:babilou/wd3/Babilou_Family_Singapore": {
 "added": "2026-10-05",
 "fails": 2,
@@ -42640,6 +42752,14 @@
 "fails": 2,
 "name": "Booz Allen",
 "ok": false,
+"worked": true
+},
+"workday:baicommunications/wd3/external": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Boldyn Networks",
+"ok": true,
 "worked": true
 },
 "workday:bailliegifford/wd3/bailliegiffordearlycareers": {
@@ -44395,6 +44515,14 @@
 "fails": 2,
 "name": "Centific",
 "ok": false,
+"worked": true
+},
+"workday:centralparknyc/wd12/central_park_conservancy": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Central Park",
+"ok": true,
 "worked": true
 },
 "workday:centrica/wd3/Centrica": {
@@ -56733,6 +56861,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Salesforce",
+"ok": true,
+"worked": true
+},
+"workday:salesforce/wd12/Slack": {
+"added": "2026-12-19",
+"fails": 0,
+"from": "survey",
+"name": "Slack",
 "ok": true,
 "worked": true
 },
