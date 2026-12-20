@@ -902,6 +902,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:bestow": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Bestow",
+"ok": true,
+"worked": true
+},
 "ashby:better-mortgage": {
 "added": "2026-10-05",
 "fails": 0,
@@ -4798,6 +4806,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:strava": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Strava",
+"ok": true,
+"worked": true
+},
 "ashby:subtotal": {
 "added": "2026-10-29",
 "fails": 0,
@@ -8433,6 +8449,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Captiveaire",
+"ok": true,
+"worked": true
+},
+"greenhouse:cardata": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Cardata",
 "ok": true,
 "worked": true
 },
@@ -13384,6 +13408,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:olympusproperty": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Olympus Property",
+"ok": true,
+"worked": true
+},
 "greenhouse:omnicomhealth": {
 "added": "2026-10-05",
 "fails": 0,
@@ -14548,6 +14580,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:sambanovasystems": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Sambanovasystems",
+"ok": true,
+"worked": true
+},
 "greenhouse:samsara": {
 "added": "2026-10-05",
 "fails": 0,
@@ -14966,6 +15006,14 @@
 "added": "2026-10-06",
 "fails": 0,
 "name": "Signifyd",
+"ok": true,
+"worked": true
+},
+"greenhouse:silananotechnologies": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Sila Nanotechnologies",
 "ok": true,
 "worked": true
 },
@@ -15494,6 +15542,14 @@
 "added": "2026-10-24",
 "fails": 0,
 "name": "KRAFTON",
+"ok": true,
+"worked": true
+},
+"greenhouse:successacademycharterschool": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Success Academy Charter Schools",
 "ok": true,
 "worked": true
 },
@@ -23861,6 +23917,14 @@
 "ok": true,
 "worked": true
 },
+"lever:blbglaw": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Bernstein Litowitz Berger & Grossmann LLP",
+"ok": true,
+"worked": true
+},
 "lever:bosonai": {
 "added": "2026-10-23",
 "fails": 0,
@@ -24929,6 +24993,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Jobgether",
+"ok": true,
+"worked": true
+},
+"lever:joelefrank": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Joele Frank",
 "ok": true,
 "worked": true
 },
@@ -28042,6 +28114,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:ejzg.fa.us6.oraclecloud.com/CX_1": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Travelport Candidate Experience site",
+"ok": true,
+"worked": true
+},
 "oracle:ekaw.fa.us2.oraclecloud.com/CX": {
 "added": "2026-10-05",
 "fails": 0,
@@ -30986,6 +31066,14 @@
 "fails": 0,
 "from": "survey",
 "name": "AtlantiCare",
+"ok": true,
+"worked": true
+},
+"oracle:ibzbjb.fa.ocs.oraclecloud.com/MLC": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Ibzbjb",
 "ok": true,
 "worked": true
 },
@@ -36759,6 +36847,14 @@
 },
 "ukg:recruiting.ultipro.com/RAD1003RIA/fddd05b7-3c48-40d1-90d2-8262111a39d1": {
 "added": "2026-10-05",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/RCB1000BGLW/830fae57-0e54-21ed-8c62-6b9e4ff555ae": {
+"added": "2026-12-20",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -43282,6 +43378,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Biltmore",
+"ok": true,
+"worked": true
+},
+"workday:biocryst/wd501/external": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Biocryst",
 "ok": true,
 "worked": true
 },
@@ -55181,6 +55285,14 @@
 "ok": false,
 "worked": true
 },
+"workday:pinebridge/wd5/pinebridge_campus_site": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "PineBridge Investments",
+"ok": true,
+"worked": true
+},
 "workday:pinebridge/wd5/pinebridge_career_site": {
 "added": "2026-12-15",
 "fails": 0,
@@ -57663,6 +57775,14 @@
 "from": "survey",
 "name": "Solera Holdings",
 "ok": false,
+"worked": true
+},
+"workday:solutionhealth/wd1/Careers": {
+"added": "2026-12-20",
+"fails": 0,
+"from": "survey",
+"name": "Solutionhealth",
+"ok": true,
 "worked": true
 },
 "workday:som/wd5/external": {
