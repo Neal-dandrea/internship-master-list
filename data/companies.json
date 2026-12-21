@@ -6467,6 +6467,14 @@
 "ok": true,
 "worked": true
 },
+"eightfold:jhu.eightfold.ai|jhu.edu": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Johns Hopkins University",
+"ok": true,
+"worked": true
+},
 "eightfold:johndeere.eightfold.ai|": {
 "added": "2026-10-05",
 "fails": 0,
@@ -9965,6 +9973,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Farm Sanctuary",
+"ok": true,
+"worked": true
+},
+"greenhouse:faropoint": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Faropoint",
 "ok": true,
 "worked": true
 },
@@ -16606,6 +16622,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Vtex",
+"ok": true,
+"worked": true
+},
+"greenhouse:vulcanelements": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Vulcan Elements",
 "ok": true,
 "worked": true
 },
@@ -24135,6 +24159,14 @@
 "ok": true,
 "worked": true
 },
+"lever:commoncause": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Common Cause",
+"ok": true,
+"worked": true
+},
 "lever:communityactionhouse": {
 "added": "2026-11-12",
 "fails": 0,
@@ -28982,6 +29014,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:ewij.fa.us8.oraclecloud.com/CX_1": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Mission Support & Test Services, LLC (MSTS)",
+"ok": true,
+"worked": true
+},
 "oracle:ewvl.fa.us8.oraclecloud.com/CX_1": {
 "added": "2026-10-05",
 "fails": 0,
@@ -32145,6 +32185,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:Artelia": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Artelia",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:Aumovio": {
 "added": "2026-10-05",
 "fails": 0,
@@ -33978,6 +34026,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Carousell Group",
+"ok": true,
+"worked": true
+},
+"smartrecruiters:cima2": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "CIMA+",
 "ok": true,
 "worked": true
 },
@@ -36213,6 +36269,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/KLO1000KLUS/7cf55c31-cda5-4c67-b502-0000146802d1": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/LAF1002LAFA/1a07d948-3361-48d7-89f2-002c5a48346c": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36551,6 +36615,14 @@
 },
 "ukg:recruiting.ultipro.com/NOR1076NCHS/349a274a-4012-4352-badf-4abdec50aad0": {
 "added": "2026-10-05",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/NOV1013NOVAE/aecd1e88-706d-4e88-b1ad-814f7103d3a9": {
+"added": "2026-12-21",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -37013,6 +37085,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/SCI1003/c166f9af-3e28-a8e2-590c-1b51cbf69a53": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/SCO1005SCOF/26f8b311-d9ed-49e3-ab9e-a3952acdcba0": {
 "added": "2026-10-05",
 "fails": 0,
@@ -37335,6 +37415,14 @@
 },
 "ukg:recruiting.ultipro.com/UNI1028MUSHG/3f59b518-eaf0-4878-9367-d9d5411872f9": {
 "added": "2026-12-02",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/UNI1039UASC/6038d855-6c9a-480e-9c31-fccbf1f9f16f": {
+"added": "2026-12-21",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -46976,6 +47064,14 @@
 "ok": true,
 "worked": true
 },
+"workday:elliottdavis/wd5/ed-entry": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Elliottdavis",
+"ok": true,
+"worked": true
+},
 "workday:elliottgroup/wd5/ElliottCareers": {
 "added": "2026-10-05",
 "fails": 2,
@@ -48968,6 +49064,14 @@
 "from": "survey",
 "name": "Voya Financial",
 "ok": false,
+"worked": true
+},
+"workday:gogo/wd503/careers": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Gogo",
+"ok": true,
 "worked": true
 },
 "workday:goldbeck/wd103/goldbeck-jobs": {
@@ -53820,6 +53924,14 @@
 "fails": 0,
 "from": "survey",
 "name": "New Braunfels",
+"ok": true,
+"worked": true
+},
+"workday:newchartertech/wd12/newchartertechnologies": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "New Charter Technologies",
 "ok": true,
 "worked": true
 },
@@ -61756,6 +61868,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Wolverine World Wide",
+"ok": true,
+"worked": true
+},
+"workday:wycliffe/wd1/SIL_Careers": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Wycliffe",
 "ok": true,
 "worked": true
 },
