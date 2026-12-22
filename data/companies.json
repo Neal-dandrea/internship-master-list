@@ -2486,6 +2486,22 @@
 "ok": true,
 "worked": true
 },
+"ashby:hud": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Hud",
+"ok": true,
+"worked": true
+},
+"ashby:hudson-pacific-properties": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Hudson Pacific Properties",
+"ok": true,
+"worked": true
+},
 "ashby:human-computer-lab": {
 "added": "2026-10-04",
 "fails": 0,
@@ -9588,6 +9604,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:echo": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Echo",
+"ok": true,
+"worked": true
+},
 "greenhouse:ecjobb": {
 "added": "2026-11-24",
 "fails": 0,
@@ -15896,6 +15920,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:themaritimeaquarium": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Themaritimeaquarium",
+"ok": true,
+"worked": true
+},
 "greenhouse:themjcos": {
 "added": "2026-10-04",
 "fails": 0,
@@ -16222,6 +16254,14 @@
 "fails": 0,
 "from": "survey",
 "name": "True Anomaly",
+"ok": true,
+"worked": true
+},
+"greenhouse:truecaller": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Truecaller",
 "ok": true,
 "worked": true
 },
@@ -23772,6 +23812,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Anybotics",
+"ok": true,
+"worked": true
+},
+"lever:appsamurai": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Appsamurai",
 "ok": true,
 "worked": true
 },
@@ -37277,6 +37325,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/SWI1007SWSH/2d5ce14b-91ed-42c0-aaad-b48985350a8e": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Swisher",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/TCO1001TCOM/74e57e92-4355-44d7-8471-3c6eecfda9ef": {
 "added": "2026-10-05",
 "fails": 0,
@@ -38453,6 +38509,14 @@
 "added": "2026-11-14",
 "fails": 0,
 "name": "BMLL Technologies",
+"ok": true,
+"worked": true
+},
+"workable:bos-innovations": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "BOS Innovations",
 "ok": true,
 "worked": true
 },
@@ -42245,6 +42309,14 @@
 "fails": 2,
 "name": "Ardian",
 "ok": false,
+"worked": true
+},
+"workday:aresmgmt/wd1/External": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Ares Management",
+"ok": true,
 "worked": true
 },
 "workday:areteir/wd1/Arete-Careers": {
@@ -57408,6 +57480,14 @@
 "ok": true,
 "worked": true
 },
+"workday:selfhelp/wd108/SELF_HELP_CAREERS": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Selfhelp",
+"ok": true,
+"worked": true
+},
 "workday:selinc/wd1/SEL": {
 "added": "2026-10-04",
 "fails": 2,
@@ -60535,6 +60615,14 @@
 "added": "2026-11-05",
 "fails": 0,
 "name": "Valley Children's Healthcare",
+"ok": true,
+"worked": true
+},
+"workday:valleyhealthlink/wd115/valleyhealthcareers": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Valleyhealthlink",
 "ok": true,
 "worked": true
 },
