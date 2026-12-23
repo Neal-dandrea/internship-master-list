@@ -559,6 +559,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:amca": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Amca",
+"ok": true,
+"worked": true
+},
 "ashby:american-housing": {
 "added": "2026-11-22",
 "fails": 0,
@@ -3753,6 +3761,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:outpost": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Outpost",
+"ok": true,
+"worked": true
+},
 "ashby:outpostnow": {
 "added": "2026-10-05",
 "fails": 0,
@@ -4797,6 +4813,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Steadily",
+"ok": true,
+"worked": true
+},
+"ashby:stedi": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Stedi",
 "ok": true,
 "worked": true
 },
@@ -6763,6 +6787,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "10a Labs",
+"ok": true,
+"worked": true
+},
+"greenhouse:2026_summer_intern_program": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "2026 Summer Intern Program",
 "ok": true,
 "worked": true
 },
@@ -9639,6 +9671,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Electraaero",
+"ok": true,
+"worked": true
+},
+"greenhouse:elementbiosciences": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Element Biosciences",
 "ok": true,
 "worked": true
 },
@@ -12833,6 +12873,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:mitsubishimotorsna": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Mitsubishi Motors North America, Inc.",
+"ok": true,
+"worked": true
+},
 "greenhouse:modelcorp": {
 "added": "2026-10-05",
 "fails": 0,
@@ -14349,6 +14397,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:renaissancelearning-nam": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Renaissance",
+"ok": true,
+"worked": true
+},
 "greenhouse:rendezvousrobotics": {
 "added": "2026-10-04",
 "fails": 0,
@@ -14385,6 +14441,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Revlon Corporate",
+"ok": true,
+"worked": true
+},
+"greenhouse:revolutionmedicines": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Revolutionmedicines",
 "ok": true,
 "worked": true
 },
@@ -16421,6 +16485,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:usconec": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "US Conec",
+"ok": true,
+"worked": true
+},
 "greenhouse:uvimco": {
 "added": "2026-11-21",
 "fails": 0,
@@ -17010,6 +17082,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Yaleinvestmentsoffice",
+"ok": true,
+"worked": true
+},
+"greenhouse:zambold": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "KoBold Metals Zambia",
 "ok": true,
 "worked": true
 },
@@ -23478,6 +23558,14 @@
 "ok": true,
 "worked": true
 },
+"lever:Coda": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Coda",
+"ok": true,
+"worked": true
+},
 "lever:Complex": {
 "added": "2026-10-16",
 "fails": 0,
@@ -25561,6 +25649,14 @@
 "ok": true,
 "worked": true
 },
+"lever:outsight": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Outsight",
+"ok": true,
+"worked": true
+},
 "lever:palantir": {
 "added": "2026-10-04",
 "fails": 0,
@@ -26576,6 +26672,14 @@
 "from": "survey",
 "name": "Waterfall",
 "ok": false,
+"worked": true
+},
+"lever:wattpad": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "WEBTOON Entertainment Inc. (Wattpad & WEBTOON Family of Brands)",
+"ok": true,
 "worked": true
 },
 "lever:wearedream": {
@@ -34445,6 +34549,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:ib-vogt-gmbh": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Ib Vogt Gmbh",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:ikanoretail": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36527,6 +36639,14 @@
 },
 "ukg:recruiting.ultipro.com/MOS1005/8a5166bf-4cd3-6e94-af44-9cdd29bad37e": {
 "added": "2026-10-05",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/MRO1000MROC/84de441e-f248-432e-9857-ba2a003c4f55": {
+"added": "2026-12-23",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -49684,6 +49804,14 @@
 "ok": false,
 "worked": true
 },
+"workday:healthcarerealty/wd501/external_career_site": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Healthcarerealty",
+"ok": true,
+"worked": true
+},
 "workday:hec/wd5/Harvest_Midstream": {
 "added": "2026-10-11",
 "fails": 1,
@@ -54100,6 +54228,14 @@
 "ok": false,
 "worked": true
 },
+"workday:nibcatwork/wd3/external": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Nibcatwork",
+"ok": true,
+"worked": true
+},
 "workday:nidec/wd1/nidec": {
 "added": "2026-10-04",
 "fails": 2,
@@ -54612,6 +54748,14 @@
 "added": "2026-11-28",
 "fails": 0,
 "name": "ODL",
+"ok": true,
+"worked": true
+},
+"workday:ofcom/wd3/Ofcom_Careers": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Ofcom",
 "ok": true,
 "worked": true
 },
@@ -60443,6 +60587,14 @@
 "from": "survey",
 "name": "Uq",
 "ok": false,
+"worked": true
+},
+"workday:uq/wd3/uqaboriginalandtorresstraitislanderpeoplesemployment": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Uq",
+"ok": true,
 "worked": true
 },
 "workday:uq/wd3/uqcareers": {
