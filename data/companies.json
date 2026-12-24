@@ -3513,6 +3513,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:noialabs": {
+"added": "2026-12-24",
+"fails": 0,
+"from": "survey",
+"name": "No\u00efa Labs",
+"ok": true,
+"worked": true
+},
 "ashby:nomos": {
 "added": "2026-10-05",
 "fails": 0,
@@ -4407,6 +4415,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Robco",
+"ok": true,
+"worked": true
+},
+"ashby:robin-radar": {
+"added": "2026-12-24",
+"fails": 0,
+"from": "survey",
+"name": "Robin Radar",
 "ok": true,
 "worked": true
 },
@@ -12402,6 +12418,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:ls3p": {
+"added": "2026-12-24",
+"fails": 0,
+"from": "survey",
+"name": "Ls3P",
+"ok": true,
+"worked": true
+},
 "greenhouse:lucanetgroup": {
 "added": "2026-10-05",
 "fails": 0,
@@ -16427,6 +16451,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Ultragenyxpharmaceutical",
+"ok": true,
+"worked": true
+},
+"greenhouse:unanet": {
+"added": "2026-12-24",
+"fails": 0,
+"from": "survey",
+"name": "Unanet",
 "ok": true,
 "worked": true
 },
@@ -26775,6 +26807,14 @@
 "ok": true,
 "worked": true
 },
+"lever:wpromote": {
+"added": "2026-12-24",
+"fails": 0,
+"from": "survey",
+"name": "Wpromote",
+"ok": true,
+"worked": true
+},
 "lever:wr": {
 "added": "2026-10-05",
 "fails": 0,
@@ -29409,6 +29449,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Fa Eqgp Saasfaprod1",
+"ok": true,
+"worked": true
+},
+"oracle:fa-eqnk-saasfaprod1.fa.ocs.oraclecloud.com/cx_6001": {
+"added": "2026-12-24",
+"fails": 0,
+"from": "survey",
+"name": "bolttech",
 "ok": true,
 "worked": true
 },
@@ -37405,6 +37453,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/SUM1007SUMCU/e30746ba-96e7-4dbb-8472-b4993f78eb75": {
+"added": "2026-12-24",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/SUN1006SUNCO/3020793f-3cf2-47ed-a5c3-081d69391773": {
 "added": "2026-12-12",
 "fails": 0,
@@ -37679,6 +37735,14 @@
 },
 "ukg:recruiting.ultipro.com/VIS1010VFCU/8aa6443c-bdeb-4ca6-a33d-6c538463a2c4": {
 "added": "2026-10-05",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/VMS1001VMS/9388a390-4cce-4189-9528-ced5c42967a6": {
+"added": "2026-12-24",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -44033,6 +44097,14 @@
 "from": "survey",
 "name": "Bridgestone (Wf External Careers)",
 "ok": false,
+"worked": true
+},
+"workday:brighthorizons/wd5/external-northamerica": {
+"added": "2026-12-24",
+"fails": 0,
+"from": "survey",
+"name": "Brighthorizons",
+"ok": true,
 "worked": true
 },
 "workday:brightli/wd5/BrightliTalent": {
@@ -61739,6 +61811,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Westernhome",
+"ok": true,
+"worked": true
+},
+"workday:wibr/wd1/WIBR-Careers": {
+"added": "2026-12-24",
+"fails": 0,
+"from": "survey",
+"name": "Wibr",
 "ok": true,
 "worked": true
 },
