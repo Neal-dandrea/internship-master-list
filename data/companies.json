@@ -13433,6 +13433,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:oceanx": {
+"added": "2026-12-25",
+"fails": 0,
+"from": "survey",
+"name": "Oceanx",
+"ok": true,
+"worked": true
+},
 "greenhouse:octagon": {
 "added": "2026-10-05",
 "fails": 0,
@@ -32378,6 +32386,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:ApexCleanEnergy": {
+"added": "2026-12-25",
+"fails": 0,
+"from": "survey",
+"name": "Apex Clean Energy",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:AristaNetworks": {
 "added": "2026-10-04",
 "fails": 0,
@@ -41574,6 +41590,14 @@
 "from": "survey",
 "name": "Agiliti",
 "ok": false,
+"worked": true
+},
+"workday:agl/wd3/all_jobs": {
+"added": "2026-12-25",
+"fails": 0,
+"from": "survey",
+"name": "Agl",
+"ok": true,
 "worked": true
 },
 "workday:agrana/wd3/careers": {
