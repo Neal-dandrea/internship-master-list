@@ -1181,6 +1181,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:centerfield": {
+"added": "2026-12-26",
+"fails": 0,
+"from": "survey",
+"name": "Centerfield",
+"ok": true,
+"worked": true
+},
 "ashby:cerebras": {
 "added": "2026-12-14",
 "fails": 0,
@@ -3154,6 +3162,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Manex",
+"ok": true,
+"worked": true
+},
+"ashby:mapbox": {
+"added": "2026-12-26",
+"fails": 0,
+"from": "survey",
+"name": "Mapbox",
 "ok": true,
 "worked": true
 },
@@ -9097,6 +9113,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:cortland": {
+"added": "2026-12-26",
+"fails": 0,
+"from": "survey",
+"name": "Cortland",
+"ok": true,
+"worked": true
+},
 "greenhouse:cottinghambutlerinsuranceservicesinc": {
 "added": "2026-10-05",
 "fails": 0,
@@ -9392,6 +9416,14 @@
 "fails": 0,
 "from": "survey",
 "name": "DEPT\u00ae",
+"ok": true,
+"worked": true
+},
+"greenhouse:detroitlions": {
+"added": "2026-12-26",
+"fails": 0,
+"from": "survey",
+"name": "Detroit Lions",
 "ok": true,
 "worked": true
 },
@@ -15467,6 +15499,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Speedbaywarehousesolutions",
+"ok": true,
+"worked": true
+},
+"greenhouse:spin": {
+"added": "2026-12-26",
+"fails": 0,
+"from": "survey",
+"name": "Spin Careers",
 "ok": true,
 "worked": true
 },
@@ -23748,6 +23788,14 @@
 "ok": true,
 "worked": true
 },
+"lever:Zadara": {
+"added": "2026-12-26",
+"fails": 0,
+"from": "survey",
+"name": "Zadara",
+"ok": true,
+"worked": true
+},
 "lever:acceldata": {
 "added": "2026-10-04",
 "fails": 0,
@@ -24998,6 +25046,14 @@
 "added": "2026-10-04",
 "fails": 0,
 "name": "GoMaterials",
+"ok": true,
+"worked": true
+},
+"lever:gradion": {
+"added": "2026-12-26",
+"fails": 0,
+"from": "survey",
+"name": "Gradion",
 "ok": true,
 "worked": true
 },
@@ -38595,6 +38651,14 @@
 "ok": true,
 "worked": true
 },
+"workable:bank-al-etihad": {
+"added": "2026-12-26",
+"fails": 0,
+"from": "survey",
+"name": "Bank al Etihad",
+"ok": true,
+"worked": true
+},
 "workable:bartlett-and-co-dot-llc": {
 "added": "2026-11-04",
 "fails": 0,
@@ -45862,6 +45926,14 @@
 "from": "survey",
 "name": "Communicarehealth",
 "ok": false,
+"worked": true
+},
+"workday:compass/wd501/radian_external_career_site": {
+"added": "2026-12-26",
+"fails": 0,
+"from": "survey",
+"name": "Radian",
+"ok": true,
 "worked": true
 },
 "workday:compassion/wd5/compassioncareers": {
