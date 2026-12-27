@@ -2009,6 +2009,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:float": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "Float",
+"ok": true,
+"worked": true
+},
 "ashby:flosports": {
 "added": "2026-11-20",
 "fails": 0,
@@ -5499,6 +5507,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:weave": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "Weave",
+"ok": true,
+"worked": true
+},
 "ashby:weaviate": {
 "added": "2026-10-05",
 "fails": 0,
@@ -7110,6 +7126,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Aircall",
+"ok": true,
+"worked": true
+},
+"greenhouse:aircapture": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "Aircapture",
 "ok": true,
 "worked": true
 },
@@ -11558,6 +11582,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:instacart": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "Instacart",
+"ok": true,
+"worked": true
+},
 "greenhouse:instalilyai": {
 "added": "2026-10-04",
 "fails": 0,
@@ -13136,6 +13168,14 @@
 "fails": 0,
 "from": "survey",
 "name": "N26",
+"ok": true,
+"worked": true
+},
+"greenhouse:nakedfarmer": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "Naked Farmer Careers",
 "ok": true,
 "worked": true
 },
@@ -35284,6 +35324,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:techo-bloc": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "Techo Bloc",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:theapareciofoundationnfp": {
 "added": "2026-10-05",
 "fails": 0,
@@ -35888,6 +35936,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/CLE1000TRIBE/238e1889-8939-44ff-b2ab-ec69103cdd0d": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/CLE1005/cb250f0d-7f5e-4583-7b1f-d74442b2b8b8": {
 "added": "2026-11-03",
 "fails": 0,
@@ -36098,6 +36154,14 @@
 },
 "ukg:recruiting.ultipro.com/ERB1000ERBE/4f22042e-8f8e-4ae0-8cd3-a7a2ad563d04": {
 "added": "2026-12-03",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/EXO1000EXO/a74089e3-a720-eb42-08c6-31c7d206b3ea": {
+"added": "2026-12-27",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -37410,6 +37474,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Service Employees International Union",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/SGF1000SGFS/8daa09e3-0c07-4497-8d06-48273e07968f": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "US Fertility",
 "ok": true,
 "worked": true
 },
@@ -46749,6 +46821,14 @@
 "ok": false,
 "worked": true
 },
+"workday:deseretmanagement/wd1/templesquarehospitality": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "Temple Square Hospitality",
+"ok": true,
+"worked": true
+},
 "workday:desjardins/wd10/Desjardins": {
 "added": "2026-10-05",
 "fails": 0,
@@ -47845,6 +47925,14 @@
 "from": "survey",
 "name": "Essentia Health",
 "ok": false,
+"worked": true
+},
+"workday:essity/wd3/hms_job_opportunities": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "Essity",
+"ok": true,
 "worked": true
 },
 "workday:essity/wd3/job_opportunities": {
@@ -49701,6 +49789,14 @@
 "fails": 1,
 "name": "Haleon",
 "ok": false,
+"worked": true
+},
+"workday:gtt/wd3/external": {
+"added": "2026-12-27",
+"fails": 0,
+"from": "survey",
+"name": "Gtt",
+"ok": true,
 "worked": true
 },
 "workday:guardianlife/wd5/guardian-life-careers": {
