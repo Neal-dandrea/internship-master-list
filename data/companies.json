@@ -5635,6 +5635,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:yepoda": {
+"added": "2026-12-28",
+"fails": 0,
+"from": "survey",
+"name": "Yepoda",
+"ok": true,
+"worked": true
+},
 "ashby:yotta": {
 "added": "2026-10-04",
 "fails": 0,
@@ -12652,6 +12660,14 @@
 "added": "2026-10-29",
 "fails": 0,
 "name": "Mantari",
+"ok": true,
+"worked": true
+},
+"greenhouse:margaux": {
+"added": "2026-12-28",
+"fails": 0,
+"from": "survey",
+"name": "Margaux",
 "ok": true,
 "worked": true
 },
@@ -35952,6 +35968,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/COL1019/b0fa2817-356d-4cf6-6909-73610c1299d7": {
+"added": "2026-12-28",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/COL1030CWF/d1d83d8e-bd7f-41c5-ac90-f1b4796fa63f": {
 "added": "2026-10-11",
 "fails": 0,
@@ -37893,6 +37917,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/WEI1003/0e982683-539b-1a76-d39a-221637b5ef2e": {
+"added": "2026-12-28",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/WEL1008WLLT/30969ce4-3b7e-40a6-b86c-34d3616fe0ed": {
 "added": "2026-10-19",
 "fails": 0,
@@ -38649,6 +38681,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Ascendis Pharma",
+"ok": true,
+"worked": true
+},
+"workable:ascension-publishing-group": {
+"added": "2026-12-28",
+"fails": 0,
+"from": "survey",
+"name": "Ascension Publishing Group",
 "ok": true,
 "worked": true
 },
