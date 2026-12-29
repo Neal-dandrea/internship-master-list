@@ -710,6 +710,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:arrive": {
+"added": "2026-12-29",
+"fails": 0,
+"from": "survey",
+"name": "Arrive",
+"ok": true,
+"worked": true
+},
 "ashby:assorthealth": {
 "added": "2026-10-16",
 "fails": 0,
@@ -8888,6 +8896,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:clear": {
+"added": "2026-12-29",
+"fails": 0,
+"from": "survey",
+"name": "Clear",
+"ok": true,
+"worked": true
+},
 "greenhouse:clearstreet": {
 "added": "2026-10-07",
 "fails": 0,
@@ -9368,6 +9384,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Decathlontechnology",
+"ok": true,
+"worked": true
+},
+"greenhouse:decathlontechnologyen": {
+"added": "2026-12-29",
+"fails": 0,
+"from": "survey",
+"name": "Decathlon Digital EN",
 "ok": true,
 "worked": true
 },
@@ -13827,6 +13851,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Pantheon Ventures Careers",
+"ok": true,
+"worked": true
+},
+"greenhouse:paradigmtreatmentcenters": {
+"added": "2026-12-29",
+"fails": 0,
+"from": "survey",
+"name": "Paradigmtreatmentcenters",
 "ok": true,
 "worked": true
 },
@@ -33888,6 +33920,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:TheNielsenCompany": {
+"added": "2026-12-29",
+"fails": 0,
+"from": "survey",
+"name": "Nielsen",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:ThePanaroGroup": {
 "added": "2026-10-05",
 "fails": 0,
@@ -34969,6 +35009,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Miratech",
+"ok": true,
+"worked": true
+},
+"smartrecruiters:mountfitchetgroup": {
+"added": "2026-12-29",
+"fails": 0,
+"from": "survey",
+"name": "Mountfitchet Group",
 "ok": true,
 "worked": true
 },
@@ -51877,6 +51925,14 @@
 "ok": false,
 "worked": true
 },
+"workday:keyera/wd10/Keyera_Careers": {
+"added": "2026-12-29",
+"fails": 0,
+"from": "survey",
+"name": "Keyera",
+"ok": true,
+"worked": true
+},
 "workday:kimberlyclark/wd1/GLOBAL": {
 "added": "2026-10-11",
 "fails": 2,
@@ -58341,6 +58397,14 @@
 "ok": false,
 "worked": true
 },
+"workday:smartbank/wd503/Smartbank": {
+"added": "2026-12-29",
+"fails": 0,
+"from": "survey",
+"name": "Smartbank",
+"ok": true,
+"worked": true
+},
 "workday:smithfieldfoods/wd1/Careers": {
 "added": "2026-10-23",
 "fails": 1,
@@ -59441,6 +59505,14 @@
 "ok": false,
 "worked": true
 },
+"workday:tamus/wd1/tfs_external": {
+"added": "2026-12-29",
+"fails": 0,
+"from": "survey",
+"name": "Tamus",
+"ok": true,
+"worked": true
+},
 "workday:tapestry/wd108/Tapestry_Careers": {
 "added": "2026-10-28",
 "fails": 0,
@@ -59585,6 +59657,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Teladoc",
+"ok": true,
+"worked": true
+},
+"workday:teliacompany/wd3/telia_careers": {
+"added": "2026-12-29",
+"fails": 0,
+"from": "survey",
+"name": "Telia",
 "ok": true,
 "worked": true
 },
