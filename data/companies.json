@@ -9896,6 +9896,14 @@
 "ok": true,
 "worked": true
 },
+"greenhouse:ensemble": {
+"added": "2026-12-30",
+"fails": 0,
+"from": "survey",
+"name": "Ensemble",
+"ok": true,
+"worked": true
+},
 "greenhouse:ensono": {
 "added": "2026-11-17",
 "fails": 0,
@@ -29644,6 +29652,14 @@
 "ok": true,
 "worked": true
 },
+"oracle:fa-erjf-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
+"added": "2026-12-30",
+"fails": 0,
+"from": "survey",
+"name": "Strathcona County",
+"ok": true,
+"worked": true
+},
 "oracle:fa-eron-saasfaprod1.fa.ocs.oraclecloud.com/cx_2001": {
 "added": "2026-10-05",
 "fails": 0,
@@ -35842,6 +35858,14 @@
 },
 "ukg:recruiting.ultipro.com/BRO1008BMIC/67f5ad86-545d-42ef-bb07-cb84ada298ea": {
 "added": "2026-10-05",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/BRY1002BSC/6b838b9a-cd2b-436a-903b-0de7b6e17b4f": {
+"added": "2026-12-30",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -43721,6 +43745,14 @@
 "from": "survey",
 "name": "Bcaa",
 "ok": false,
+"worked": true
+},
+"workday:bcbsaz/wd1/bcbsazcareers": {
+"added": "2026-12-30",
+"fails": 0,
+"from": "survey",
+"name": "Blue Cross Blue Shield of Arizona",
+"ok": true,
 "worked": true
 },
 "workday:bcbsks/wd1/External": {
@@ -57855,6 +57887,14 @@
 "fails": 0,
 "from": "survey",
 "name": "SCAN",
+"ok": true,
+"worked": true
+},
+"workday:scgov/wd5/SCGOV": {
+"added": "2026-12-30",
+"fails": 0,
+"from": "survey",
+"name": "Sarasota County",
 "ok": true,
 "worked": true
 },
