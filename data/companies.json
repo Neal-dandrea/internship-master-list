@@ -5080,6 +5080,14 @@
 "ok": true,
 "worked": true
 },
+"ashby:terac": {
+"added": "2026-12-31",
+"fails": 0,
+"from": "survey",
+"name": "Terac",
+"ok": true,
+"worked": true
+},
 "ashby:terranova": {
 "added": "2026-10-04",
 "fails": 0,
@@ -34557,6 +34565,14 @@
 "ok": true,
 "worked": true
 },
+"smartrecruiters:ecovadis": {
+"added": "2026-12-31",
+"fails": 0,
+"from": "survey",
+"name": "Ecovadis",
+"ok": true,
+"worked": true
+},
 "smartrecruiters:elementalledinc": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36853,6 +36869,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/MET1011METRF/15c3e95c-3b21-790a-16f3-df13fbde06e5": {
+"added": "2026-12-31",
+"fails": 0,
+"from": "survey",
+"name": "Metropolitan Family Services",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/MIA1004MHLP/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36927,6 +36951,14 @@
 },
 "ukg:recruiting.ultipro.com/MRO1000MROC/84de441e-f248-432e-9857-ba2a003c4f55": {
 "added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/MUN1002MERSM/d591ded2-8481-4a45-8d96-4320d1fbdfd9": {
+"added": "2026-12-31",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
@@ -41845,6 +41877,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Agl",
+"ok": true,
+"worked": true
+},
+"workday:agloan/wd5/americanagcredit": {
+"added": "2026-12-31",
+"fails": 0,
+"from": "survey",
+"name": "Americanag Credit",
 "ok": true,
 "worked": true
 },
@@ -52303,6 +52343,14 @@
 "ok": false,
 "worked": true
 },
+"workday:learfield/wd5/Learfield": {
+"added": "2026-12-31",
+"fails": 0,
+"from": "survey",
+"name": "Learfield Amplify",
+"ok": true,
+"worked": true
+},
 "workday:leerink/wd5/leerinkpartners": {
 "added": "2026-10-05",
 "fails": 2,
@@ -53039,6 +53087,14 @@
 "fails": 0,
 "from": "survey",
 "name": "UBalt",
+"ok": true,
+"worked": true
+},
+"workday:marylanning/wd1/marylanningcareers": {
+"added": "2026-12-31",
+"fails": 0,
+"from": "survey",
+"name": "Mary Lanning Healthcare",
 "ok": true,
 "worked": true
 },
@@ -55512,6 +55568,14 @@
 "from": "survey",
 "name": "Oxford",
 "ok": false,
+"worked": true
+},
+"workday:oxford/wd5/SouthernTide": {
+"added": "2026-12-31",
+"fails": 0,
+"from": "survey",
+"name": "Southern Tide",
+"ok": true,
 "worked": true
 },
 "workday:oxford/wd5/TheBeaufortBonnetCompany": {
@@ -60491,6 +60555,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Ts",
+"ok": true,
+"worked": true
+},
+"workday:tsc/wd12/TSC-Careers": {
+"added": "2026-12-31",
+"fails": 0,
+"from": "survey",
+"name": "Tsc",
 "ok": true,
 "worked": true
 },
