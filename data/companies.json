@@ -24479,6 +24479,14 @@
 "ok": true,
 "worked": true
 },
+"lever:cologix": {
+"added": "2027-01-01",
+"fails": 0,
+"from": "survey",
+"name": "Cologix",
+"ok": true,
+"worked": true
+},
 "lever:commencis": {
 "added": "2026-10-05",
 "fails": 0,
@@ -36040,6 +36048,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/CIT1020/9566e938-488b-c58f-1eaa-1e49ce7a4e67": {
+"added": "2027-01-01",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/CLE1000TRIBE/238e1889-8939-44ff-b2ab-ec69103cdd0d": {
 "added": "2026-12-27",
 "fails": 0,
@@ -36511,6 +36527,14 @@
 "ok": true,
 "worked": true
 },
+"ukg:recruiting.ultipro.com/GRA1017GRYT/ae441110-89bd-444d-8ad2-b76c7b9db7a9": {
+"added": "2027-01-01",
+"fails": 0,
+"from": "survey",
+"name": "Gray Local Media",
+"ok": true,
+"worked": true
+},
 "ukg:recruiting.ultipro.com/GRE1037GSPAD/bf7d9506-bcec-456d-9c6b-7610ffe5938d": {
 "added": "2026-10-31",
 "fails": 0,
@@ -36636,6 +36660,14 @@
 "fails": 0,
 "from": "survey",
 "name": "Charlotte Hornets",
+"ok": true,
+"worked": true
+},
+"ukg:recruiting.ultipro.com/HUB1002HRCI/9e8e5853-6479-44e5-a9ff-a5fdfdfd2280": {
+"added": "2027-01-01",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
 "ok": true,
 "worked": true
 },
